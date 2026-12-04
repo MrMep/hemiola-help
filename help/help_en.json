@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "language": "en",
   "sections": [
     {
@@ -13,11 +13,23 @@
         },
         {
           "type": "para",
-          "text": "Hemiola is free on mobile. The Free version allows up to 3 presets per section. A one-time Pro upgrade (iOS/Android) removes that limit. Cloud subscriptions unlock additional features and supersede the one-time purchase for the duration of the subscription — see the Cloud Account section for details."
+          "text": "Hemiola is free on mobile. The Free version allows up to 3 presets per section. A one-time Pro upgrade removes that limit. Cloud subscriptions unlock additional features and supersede the one-time purchase for the duration of the subscription — see the Cloud Account section for details.",
+          "grant": "cloud"
         },
         {
           "type": "para",
-          "text": "Cloud features include automatic backup, preset sync across devices, a Community Library for browsing and publishing shared presets, bookmark syncing, push notifications, and a public profile."
+          "text": "Hemiola is free. The free version holds up to 3 presets per group. A one-time purchase unlocks the full version, which removes that limit and adds Live Mode and the export of sequences — see the Full Version section.",
+          "grant": "standalone"
+        },
+        {
+          "type": "para",
+          "text": "Cloud features include automatic backup, preset sync across devices, a Community Library for browsing and publishing shared presets, bookmark syncing, push notifications, and a public profile.",
+          "grant": "cloud"
+        },
+        {
+          "type": "para",
+          "text": "Everything works on your device. Your settings, presets and recordings stay there, and you can save them to a backup file — see the Backup section.",
+          "grant": "standalone"
         },
         {
           "type": "subtitle",
@@ -38,7 +50,7 @@
         },
         {
           "type": "item",
-          "text": "Sections with preset support: Piano Keyboard (scale, scroll position, pressure, haptic), Sound (analog synth + effects), Configuration Tool device pages, and MIDI Mapper (full mapping list with active/inactive state)."
+          "text": "Sections with preset support: Sound (analog synth + effects), Configuration Tool device pages, and MIDI Mapper (full mapping list with active/inactive state)."
         },
         {
           "type": "note",
@@ -58,11 +70,18 @@
         },
         {
           "type": "item",
-          "text": "Bell icon (Push Notifications) → shown for both signed-in users and guests; displays a red badge with the count of unread notifications. Tap to open the notifications panel directly below the icon. See the Push Notifications section for details."
+          "text": "Bell icon (Push Notifications) → shown for both signed-in users and guests; displays a red badge with the count of unread notifications. Tap to open the notifications panel directly below the icon. See the Push Notifications section for details.",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Community Library icon (cloud) → opens the shared preset library where you can browse, apply, import, and bookmark presets published by the community. Appears grey with a bar when the app is offline."
+          "text": "Community Library icon (cloud) → opens the shared preset library where you can browse, apply, import, and bookmark presets published by the community. Appears grey with a bar when the app is offline.",
+          "grant": "cloud"
+        },
+        {
+          "type": "item",
+          "text": "Preset Library icon → opens the library of sounds and drum patterns included with Hemiola, where you can browse, preview, apply and import presets. See the Preset Library section.",
+          "grant": "standalone"
         },
         {
           "type": "item",
@@ -90,7 +109,7 @@
         },
         {
           "type": "item",
-          "text": "Link icon (Config Tool) → accent-coloured when a supported device is connected; long-tap to activate plugin Developer/Sandbox mode"
+          "text": "Tools icon → opens the Tools section with Device, Step Sequencer and other sub-tabs. A small link icon appears overlaid when a supported device is connected. Long-tap to activate plugin Developer/Sandbox mode."
         },
         {
           "type": "item",
@@ -132,7 +151,7 @@
         },
         {
           "type": "item",
-          "text": "Store Updates (App Store / Play Store): new features and bug fixes"
+          "text": "Store Updates: new features and bug fixes"
         },
         {
           "type": "item",
@@ -152,6 +171,7 @@
       "id": "Cloud Account",
       "title": "Cloud Account",
       "icon": "account_circle",
+      "grant": "cloud",
       "entries": [
         {
           "type": "para",
@@ -163,11 +183,11 @@
         },
         {
           "type": "table",
-          "text": "Feature|Free App|Pro App|Cloud Free|Cloud Pro\nPiano Keyboard|✓|✓|✓|✓\nDrum Pads|✓|✓|✓|✓\nAnalog & SoundFont Synths|✓|✓|✓|✓\nStep Sequencer|✓|✓|✓|✓\nPresets per section|3 max|Unlimited|3 max|Unlimited\nPreview Community Presets|✓|✓|✓|✓\nDownload Community Presets|—|✓|—|✓\nShare your presets|-|-|-|✓\nConfig Tool & MIDI (mobile)|✓|✓|✓|✓\nConfig Tool & MIDI (desktop)|—|—|-|✓\nLive Mode (mobile)|—|✓|—|✓\nLive Mode (desktop)|—|—|—|✓\nSettings backup|—|—|Latest only|✓\nBackup snapshots|—|—|-|Up to 10\nMulti-device sync|—|—|Up to 2|Up to 5"
+          "text": "Feature|Free App|Pro App|Cloud Free|Cloud Pro\nPiano Keyboard|✓|✓|✓|✓\nDrum Pads|✓|✓|✓|✓\nAnalog & SoundFont Synths|✓|✓|✓|✓\nStep Sequencer (mobile)|✓|✓|✓|✓\nStep Sequencer (desktop)|—|—|—|✓\nPresets per section|3 max|Unlimited|3 max|Unlimited\nPreview Community Presets|✓|✓|✓|✓\nDownload Community Presets|—|✓|—|✓\nShare your presets|-|-|-|✓\nConfig Tool & MIDI (mobile)|✓|✓|✓|✓\nConfig Tool & MIDI (desktop)|—|—|-|✓\nLive Mode (mobile)|—|✓|—|✓\nLive Mode (desktop)|—|—|—|✓\nSettings backup|—|—|Latest only|✓\nBackup snapshots|—|—|-|Up to 10\nMulti-device sync|—|—|Up to 2|Up to 5"
         },
         {
           "type": "note",
-          "text": "App Pro = one-time in-app purchase (iOS/Android). Cloud Pro is a recurring subscription (monthly or annual). An active cloud subscription grants at least Pro-level app features on all platforms — including desktop — for the duration of the subscription. If the subscription lapses, the tier reverts to the last purchased one-time level."
+          "text": "App Pro = one-time in-app purchase. Cloud Pro is a recurring subscription (monthly or annual). An active cloud subscription grants at least Pro-level app features on all platforms — including desktop — for the duration of the subscription. If the subscription lapses, the tier reverts to the last purchased one-time level."
         },
         {
           "type": "subtitle",
@@ -267,7 +287,7 @@
         },
         {
           "type": "item",
-          "text": "The device name is set automatically based on the platform (iOS, Android, macOS, etc.)"
+          "text": "The device name is set automatically based on the running platform"
         },
         {
           "type": "item",
@@ -312,6 +332,62 @@
       ]
     },
     {
+      "id": "Full Version",
+      "title": "Full Version",
+      "icon": "workspace_premium",
+      "grant": "standalone",
+      "entries": [
+        {
+          "type": "para",
+          "text": "Hemiola is free to use. A one-time purchase unlocks the full version: there is nothing to renew and nothing to register."
+        },
+        {
+          "type": "subtitle",
+          "text": "Free And Full Version"
+        },
+        {
+          "type": "table",
+          "text": "Feature|Free|Full Version\nPiano, Drum Pads, Synths, Effects|✓|✓\nStep Sequencer|✓|✓\nConfig Tool & MIDI|✓|✓\nPreset Library|✓|✓\nBackup to file|✓|✓\nPresets per group|3 max|Unlimited\nSaved recordings (Notepad)|3 max|Unlimited\nRecording length (Notepad)|30 s|5 min\nSequencer export (MIDI, audio)|—|✓\nLive Mode|—|✓"
+        },
+        {
+          "type": "note",
+          "text": "The limit of 3 presets per group includes the default preset. Presets imported from the Preset Library or from a file count toward it."
+        },
+        {
+          "type": "subtitle",
+          "text": "Buying"
+        },
+        {
+          "type": "item",
+          "text": "Open the Hemiola Version panel from the Home screen, or tap Upgrade Options… in any dialog that mentions the full version."
+        },
+        {
+          "type": "item",
+          "text": "The purchase goes through the App Store (iPhone, iPad, Mac) or Google Play (Android), at the price shown there. It is paid once."
+        },
+        {
+          "type": "item",
+          "text": "On Windows the full version cannot be purchased yet."
+        },
+        {
+          "type": "subtitle",
+          "text": "Restoring A Purchase"
+        },
+        {
+          "type": "item",
+          "text": "Restore Purchases, in the same panel, brings back a purchase made with the same App Store or Google Play user: after reinstalling the app, on a new device, or after a factory reset."
+        },
+        {
+          "type": "item",
+          "text": "At startup Hemiola checks the purchase with the store by itself. Without a network connection the full version stays unlocked."
+        },
+        {
+          "type": "note",
+          "text": "A purchase belongs to the store user, not to the device. A purchase made on the App Store is not available on Google Play, and the other way round."
+        }
+      ]
+    },
+    {
       "id": "Scenes",
       "title": "Scenes",
       "icon": "theaters",
@@ -346,7 +422,13 @@
         },
         {
           "type": "note",
-          "text": "Scenes are not shared to the cloud community — they are local to your device and backed up with your regular settings backup (Cloud Pro)."
+          "text": "Scenes are not shared to the cloud community — they are local to your device and backed up with your regular settings backup (Cloud Pro).",
+          "grant": "cloud"
+        },
+        {
+          "type": "note",
+          "text": "Scenes are local to your device. They are included in the backup file (Preferences → Backup).",
+          "grant": "standalone"
         },
         {
           "type": "subtitle",
@@ -371,10 +453,6 @@
         {
           "type": "item",
           "text": "Device plugin parameters (if a device is connected via Configuration Tool)"
-        },
-        {
-          "type": "note",
-          "text": "Piano Keyboard settings (zoom, scroll position, pressure, haptic) are stored in separate Piano presets and are NOT included in a Scene."
         }
       ]
     },
@@ -385,7 +463,7 @@
       "entries": [
         {
           "type": "para",
-          "text": "Hemiola's keyboard spans 7 octaves with pressure sensitivity (on iOS and compatible Android devices) and multi-touch chord support."
+          "text": "Hemiola's keyboard spans 7 octaves with pressure sensitivity (on supported devices) and multi-touch chord support."
         },
         {
           "type": "para",
@@ -401,7 +479,7 @@
         },
         {
           "type": "item",
-          "text": "When enough room is available (tablet, desktop, or wider phone layouts), the tab bar and the section name / help link are shown below the keyboard."
+          "text": "When enough room is available (tablet, desktop, or wider phone layouts), the tab bar and the section name are shown below the keyboard."
         },
         {
           "type": "subtitle",
@@ -432,12 +510,8 @@
           "text": "Center icon: reset zoom to default; long-tap to center the active octave"
         },
         {
-          "type": "item",
-          "text": "Preset icon: save and recall Piano Keyboard configurations (scale, scroll position, pressure sensitivity, haptic feedback). Applying a preset immediately redraws the keyboard to the saved zoom and scroll position."
-        },
-        {
           "type": "note",
-          "text": "Windows Tablets: for best playability, disable the system option \"Three- and four-finger touch movement\" in Windows settings to avoid gesture conflicts while playing."
+          "text": "Windows Tablets: for best playability, disable the system option \"Three- and four-finger touch movement\" in Windows settings to avoid gesture conflicts while playing. iPad: for uninterrupted multi-finger play, disable four/five-finger gestures in Settings."
         }
       ]
     },
@@ -491,12 +565,8 @@
           "text": "Mute / Volume Down / Volume Up: control the master output volume."
         },
         {
-          "type": "item",
-          "text": "Help icon (top-right): open this help section."
-        },
-        {
           "type": "note",
-          "text": "Windows Tablets: for best playability, disable the system option \"Three- and four-finger touch movement\" in Windows settings to avoid gesture conflicts while playing."
+          "text": "Windows Tablets: for best playability, disable the system option \"Three- and four-finger touch movement\" in Windows settings to avoid gesture conflicts while playing. iPad: for uninterrupted multi-finger play, disable four/five-finger gestures in Settings."
         }
       ]
     },
@@ -505,6 +575,10 @@
       "title": "Step Sequencer",
       "icon": "grid_view",
       "entries": [
+        {
+          "type": "note",
+          "text": "To open the Step Sequencer, tap the Tools tab in the bottom bar, then select the Step Sequencer sub-tab."
+        },
         {
           "type": "para",
           "text": "The Step Sequencer has 16 drum tracks and a Melody / Bass track. It programs up to 32 steps of GM percussion plus a monophonic melodic line. It runs in the background: switching to other tabs does not interrupt playback."
@@ -575,11 +649,11 @@
         },
         {
           "type": "item",
-          "text": "Time (4/4 · 3/4 · 6/8 · 5/4): visual grouping indicator only — does not affect playback timing."
+          "text": "Swing (0–100, step 5): amount of swing on odd steps. 0 = straight; higher values produce a shuffle feel."
         },
         {
           "type": "item",
-          "text": "Swing (50–100): amount of swing on odd steps. 50 = straight; higher values produce a shuffle feel."
+          "text": "Trim: when enabled, the loop ends at the last active step rather than always running to step 16 or 32. Useful for shorter patterns."
         },
         {
           "type": "subtitle",
@@ -592,6 +666,22 @@
         {
           "type": "item",
           "text": "Clear Pattern: tap the trash icon to open a dialog with separate checkboxes for Drum Tracks and Melody / Bass. Only the selected tracks are cleared."
+        },
+        {
+          "type": "subtitle",
+          "text": "Export"
+        },
+        {
+          "type": "item",
+          "text": "Tap the Export… button to open the export dialog. Choose MIDI File to save the pattern as a Standard MIDI File, or Audio File to render it as a 44.1 kHz stereo WAV."
+        },
+        {
+          "type": "item",
+          "text": "Audio export: choose the number of loops (1, 2, 4, or 8), then tap Audio File. A progress indicator appears while the audio is rendered silently in the background. On desktop, a Save dialog lets you choose the destination; on mobile, the system share sheet opens."
+        },
+        {
+          "type": "item",
+          "text": "MIDI export: the file includes all drum and melody tracks at the current BPM. On desktop, a Save dialog opens; on mobile, the system share sheet opens."
         }
       ]
     },
@@ -602,7 +692,7 @@
       "entries": [
         {
           "type": "para",
-          "text": "The Configuration Tool tab displays a native UI for the connected MIDI device. Connect a supported device and tap the Config tab to configure it."
+          "text": "The Tools tab contains several sub-tabs: Device (native UI for the connected MIDI device), Step Sequencer, and others in the future. Connect a supported device and tap the Device sub-tab to configure it."
         },
         {
           "type": "subtitle",
@@ -683,6 +773,266 @@
         {
           "type": "note",
           "text": "Help pages are also open source. You can suggest improvements or contribute translations on GitHub: https://github.com/MrMep/hemiola-help"
+        }
+      ]
+    },
+    {
+      "id": "Harmonizer",
+      "title": "Harmonizer",
+      "icon": "tune",
+      "grant": "harmonizer",
+      "entries": [
+        {
+          "type": "para",
+          "text": "The Harmonizer generates up to 3 additional voices in real time, harmonised with every note you play. Voices follow a diatonic scale (intervals staying within a chosen key) or a fixed chromatic offset."
+        },
+        {
+          "type": "para",
+          "text": "To open the Harmonizer, tap the Tools tab in the bottom bar, then select the Harmonizer sub-tab."
+        },
+        {
+          "type": "subtitle",
+          "text": "Getting Started"
+        },
+        {
+          "type": "item",
+          "text": "Enable the Harmonizer with the master switch at the top of the panel."
+        },
+        {
+          "type": "item",
+          "text": "Source Device — select the MIDI device (or 'Any Device') whose notes will be harmonised. Notes from other devices pass through unchanged."
+        },
+        {
+          "type": "item",
+          "text": "Control Device — the MIDI device that sends real-time CC messages to control Harmonizer parameters remotely."
+        },
+        {
+          "type": "subtitle",
+          "text": "Voices"
+        },
+        {
+          "type": "para",
+          "text": "There are 3 independent voices (Voice 1, Voice 2, Voice 3), each with its own interval, scale, and root note."
+        },
+        {
+          "type": "item",
+          "text": "Interval — the harmonic interval for this voice, from −12 st (octave below) to +12 st (octave above). Select 'Off' to disable the voice."
+        },
+        {
+          "type": "item",
+          "text": "Scale and Root Note — define the diatonic key. Only scale tones are shown in the interval picker when Chromatic Mode is off."
+        },
+        {
+          "type": "item",
+          "text": "Velocity — the MIDI velocity of the harmonised note (0–127). Enable 'As Source' to copy the velocity from the incoming note."
+        },
+        {
+          "type": "subtitle",
+          "text": "Fixed Note"
+        },
+        {
+          "type": "para",
+          "text": "Each voice can be locked to a single pitch (pedal tone) regardless of which note is played."
+        },
+        {
+          "type": "item",
+          "text": "Enable the Fixed Note toggle, then tap Learn and play any note on the MIDI source. The note is stored immediately and Learn mode exits automatically."
+        },
+        {
+          "type": "item",
+          "text": "When a fixed note is active, the scale and interval controls for that voice are hidden."
+        },
+        {
+          "type": "subtitle",
+          "text": "Chromatic Mode"
+        },
+        {
+          "type": "para",
+          "text": "When Chromatic Mode is on, all voices use a fixed semitone offset regardless of scale. The Scale and Root Note pickers are hidden."
+        },
+        {
+          "type": "subtitle",
+          "text": "MIDI Thru"
+        },
+        {
+          "type": "para",
+          "text": "When enabled, harmonised notes are also forwarded to all connected hardware MIDI devices. The internal SoundFont always receives harmonised notes."
+        },
+        {
+          "type": "subtitle",
+          "text": "Keyboard Feedback"
+        },
+        {
+          "type": "para",
+          "text": "Harmonised notes appear on the on-screen piano keyboard with distinct colours: Voice 1 (lime green), Voice 2 (mauve pink), Voice 3 (lavender blue). In Chromatic Mode the colours shift to an orange-red family."
+        },
+        {
+          "type": "subtitle",
+          "text": "Presets"
+        },
+        {
+          "type": "para",
+          "text": "Use the Preset icon in the top bar to save and recall Harmonizer configurations."
+        },
+        {
+          "type": "subtitle",
+          "text": "Real-Time Control (CC)"
+        },
+        {
+          "type": "para",
+          "text": "When a Control Device is configured, these MIDI CC messages control the Harmonizer in real time:"
+        },
+        {
+          "type": "table",
+          "text": "CC|Parameter\nCC20|Master On/Off\nCC21|Voice 1 Interval\nCC22|Voice 2 Interval\nCC23|Voice 3 Interval\nCC24|Voice 1 Scale\nCC25|Voice 2 Scale\nCC26|Voice 3 Scale\nCC27|Root Note (shared)\nCC28|Chromatic Mode\nCC29|Chord Learning\nCC30|Voice Enable (bitmask)"
+        }
+      ]
+    },
+    {
+      "id": "Notepad",
+      "title": "Notepad",
+      "icon": "music_note_outlined",
+      "grant": "notepad",
+      "entries": [
+        {
+          "type": "para",
+          "text": "The Notepad is a multi-source MIDI recorder. It captures note events from every active source simultaneously — Piano Keyboard, Drum Pad, Step Sequencer (drums and bass), and external MIDI In — each on its own track, together with a full snapshot of all synth, effects, and SoundFont parameters at the moment of recording."
+        },
+        {
+          "type": "para",
+          "text": "To open the Notepad, tap the Tools tab in the bottom bar, then select the Notepad sub-tab."
+        },
+        {
+          "type": "subtitle",
+          "text": "Transport"
+        },
+        {
+          "type": "item",
+          "text": "Record — tap to start a new recording. All currently armed sources are captured from that moment. If a recording is already loaded, the new performance is merged into it as an overdub."
+        },
+        {
+          "type": "item",
+          "text": "Stop — ends the current recording or playback and returns to idle."
+        },
+        {
+          "type": "item",
+          "text": "Play / Pause — starts playback of the loaded recording from the current position. Tap again to pause; tap Stop to return to the beginning."
+        },
+        {
+          "type": "subtitle",
+          "text": "Tracks"
+        },
+        {
+          "type": "para",
+          "text": "The track panel shows one row per MIDI source: Piano Keyboard, Drum Pad, Sequencer Drums, Sequencer Bass, and MIDI In. Each row displays the armed state and, after recording, a waveform-style event density bar."
+        },
+        {
+          "type": "item",
+          "text": "Track settings — tap the track label to reveal a slide-out panel with per-track controls: Delete (erase all events on that track), Mute (silence during playback), Solo (hear only that track), Arm (include in next recording), and a Volume slider. Tap anywhere on the piano-roll canvas to close the panel."
+        },
+        {
+          "type": "item",
+          "text": "Arming — use the arm button in the track panel to include (or exclude) that source from the next recording. All empty tracks are armed by default. Disarmed tracks are still audible during playback."
+        },
+        {
+          "type": "item",
+          "text": "Overdub — record again over an existing recording. Only the armed tracks are replaced; events on disarmed tracks are preserved. A confirmation dialog appears if the armed tracks already contain data."
+        },
+        {
+          "type": "item",
+          "text": "Solo — tap the solo icon on a track during playback to hear only that source. Tap again to exit solo."
+        },
+        {
+          "type": "subtitle",
+          "text": "Timeline & Markers"
+        },
+        {
+          "type": "para",
+          "text": "The timeline ruler shows the full duration of the loaded recording. Two markers (start and end) define a region for loop playback and overdub targeting."
+        },
+        {
+          "type": "item",
+          "text": "Drag the start marker (left triangle) or end marker (right triangle) to set the loop region. On touch screens, a generous hit area makes dragging easy."
+        },
+        {
+          "type": "item",
+          "text": "Loop toggle — when loop mode is on, playback repeats continuously within the marked region. Recording in loop mode overdubs only the marked window on each pass."
+        },
+        {
+          "type": "subtitle",
+          "text": "Notes List"
+        },
+        {
+          "type": "para",
+          "text": "Tap the preset icon in the app bar to open the Notes list, which shows all saved recordings."
+        },
+        {
+          "type": "item",
+          "text": "Save — tap the preset icon in the app bar to open the Notes list. When a new unsaved recording is present, the dialog shows an \"Add new\" button: tap it to name and permanently store the recording. The free version can save up to 3 recordings; the full version has no limit."
+        },
+        {
+          "type": "item",
+          "text": "Load — tap a recording in the list to load it into the editor. Any unsaved changes prompt a confirmation."
+        },
+        {
+          "type": "item",
+          "text": "Rename — tap the edit (pencil) icon on a recording tile to rename it."
+        },
+        {
+          "type": "item",
+          "text": "Delete — tap the delete (trash) icon on a recording tile. A confirmation dialog prevents accidental deletion."
+        },
+        {
+          "type": "subtitle",
+          "text": "Export"
+        },
+        {
+          "type": "item",
+          "text": "Tap the export icon on a note tile to open the Export dialog. Choose MIDI File or Audio File."
+        },
+        {
+          "type": "item",
+          "text": "MIDI File — exports a Standard MIDI File with one track per recorded source, preserving channels, velocities, and the current BPM. On desktop a Save dialog opens; on mobile the system share sheet appears."
+        },
+        {
+          "type": "item",
+          "text": "Audio File — Mixed: renders all non-muted tracks together as a single stereo 44.1 kHz WAV. Separate Tracks (ZIP): renders each track individually and bundles the WAV files into a ZIP archive. The separate-tracks option is available only when at least two tracks contain events."
+        },
+        {
+          "type": "note",
+          "text": "Audio export renders silently in the background using the current Sound generator patch. A progress indicator is shown while rendering."
+        },
+        {
+          "type": "subtitle",
+          "text": "Community Library",
+          "grant": "cloud"
+        },
+        {
+          "type": "para",
+          "text": "A recording can be published to the Community Library so other users can browse, preview, and import it.",
+          "grant": "cloud"
+        },
+        {
+          "type": "item",
+          "text": "Tap the publish icon (globe) on a recording tile to open the Publish dialog. The notepad section is pre-selected; you can include or exclude other sections (Sound, Device, Sequence, Harmonizer) in the same preset.",
+          "grant": "cloud"
+        },
+        {
+          "type": "item",
+          "text": "In the Community Library, use the Notes filter chip to browse published notepad presets. Applying a preset loads the recording as a pending note; importing saves it directly to your Notes list.",
+          "grant": "cloud"
+        },
+        {
+          "type": "subtitle",
+          "text": "Keyboard Shortcuts (Desktop)"
+        },
+        {
+          "type": "table",
+          "text": "Key|Action\nSpace|Play / Pause\nR|Toggle Record"
+        },
+        {
+          "type": "note",
+          "text": "Shortcuts are active only when the Notepad tab is open and no text field has focus. Combinations with Shift are passed through to the Step Sequencer."
         }
       ]
     },
@@ -1266,6 +1616,7 @@
       "id": "Community Library",
       "title": "Community Library",
       "icon": "cloud_queue",
+      "grant": "cloud",
       "entries": [
         {
           "type": "para",
@@ -1414,9 +1765,74 @@
       ]
     },
     {
+      "id": "Preset Library",
+      "title": "Preset Library",
+      "icon": "library_music",
+      "grant": "standalone",
+      "entries": [
+        {
+          "type": "para",
+          "text": "The Preset Library holds the sounds and drum patterns included with Hemiola. It works without a network connection."
+        },
+        {
+          "type": "subtitle",
+          "text": "Browsing"
+        },
+        {
+          "type": "item",
+          "text": "Open it from the library icon in the app bar, or from the Control Center."
+        },
+        {
+          "type": "item",
+          "text": "Choose a pack, or All Packs. Filter by type (Sound, Sequence) and search by name, description or tag."
+        },
+        {
+          "type": "item",
+          "text": "Open a preset to read its description, and use Preview to hear it without changing your current sound."
+        },
+        {
+          "type": "subtitle",
+          "text": "Apply And Import"
+        },
+        {
+          "type": "item",
+          "text": "Apply loads the preset into the app right away, without saving it. If you have unsaved changes, you are asked what to do with them first."
+        },
+        {
+          "type": "item",
+          "text": "Import saves the preset among your own, under a name you choose, without changing what is playing. A sound is saved as an Analog Synth preset together with its effects; a drum pattern as a Step Sequencer preset."
+        },
+        {
+          "type": "note",
+          "text": "Everyone can apply. Importing counts toward the limit of the free version: 3 presets per group, the default one included."
+        },
+        {
+          "type": "subtitle",
+          "text": "Preset Files"
+        },
+        {
+          "type": "item",
+          "text": "Export Preset…, in the preset list, saves the current preset to a file that you can send to another Hemiola user or keep as a copy."
+        },
+        {
+          "type": "item",
+          "text": "Import From File…, in the preset list and in the library, opens a preset file and lets you apply or import what it contains."
+        },
+        {
+          "type": "subtitle",
+          "text": "Credits"
+        },
+        {
+          "type": "para",
+          "text": "The drum patterns of the Pocket Operations pack are © Pocket Operations - https://shittyrecording.studio/"
+        }
+      ]
+    },
+    {
       "id": "PushNotifications",
       "title": "Push Notifications",
       "icon": "notifications_none",
+      "grant": "cloud",
       "entries": [
         {
           "type": "para",
@@ -1491,6 +1907,10 @@
         },
         {
           "type": "item",
+          "text": "Lock Landscape View / Lock Portrait View: locks the display to the current orientation, preventing automatic rotation."
+        },
+        {
+          "type": "item",
           "text": "Controls Autopilot: automatically navigate to affected controls when MIDI parameters change via built-in mappings."
         },
         {
@@ -1499,11 +1919,13 @@
         },
         {
           "type": "subtitle",
-          "text": "Cloud"
+          "text": "Cloud",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Stay Signed On: when enabled, the app keeps you logged in across sessions."
+          "text": "Stay Signed On: when enabled, the app keeps you logged in across sessions.",
+          "grant": "cloud"
         },
         {
           "type": "subtitle",
@@ -1527,15 +1949,141 @@
         },
         {
           "type": "subtitle",
+          "text": "Local Plugins"
+        },
+        {
+          "type": "item",
+          "text": "Lists the device plugins you saved from a file, each with a Remove button. The section appears once at least one plugin is saved. See the Local Plugins section."
+        },
+        {
+          "type": "subtitle",
+          "text": "Backup"
+        },
+        {
+          "type": "item",
+          "text": "Export Backup saves your settings, presets, recordings and local plugins to a file; Restore From File brings a backup back. See the Backup section."
+        },
+        {
+          "type": "subtitle",
           "text": "Factory Reset"
         },
         {
           "type": "para",
-          "text": "Erases all saved preferences, presets, and cloud device registration. The app closes and restarts fresh on the next launch."
+          "text": "Erases all saved preferences, presets, and cloud device registration. The app closes and restarts fresh on the next launch.",
+          "grant": "cloud"
+        },
+        {
+          "type": "para",
+          "text": "Erases all saved preferences, presets, recordings and local plugins. The app closes and restarts fresh on the next launch.",
+          "grant": "standalone"
         },
         {
           "type": "note",
-          "text": "Factory Reset cannot be undone. Your cloud account and published presets are not affected — only the local data on this device is erased."
+          "text": "Factory Reset cannot be undone. Your cloud account and published presets are not affected — only the local data on this device is erased.",
+          "grant": "cloud"
+        },
+        {
+          "type": "note",
+          "text": "Factory Reset cannot be undone. Export a backup first if you want to keep your data. A purchase of the full version is not lost: restore it afterwards with Restore Purchases.",
+          "grant": "standalone"
+        }
+      ]
+    },
+    {
+      "id": "Backup",
+      "title": "Backup",
+      "icon": "save_alt",
+      "entries": [
+        {
+          "type": "para",
+          "text": "A backup is a file that holds the state of the app: settings, presets, recordings and the plugins you saved from a file. You keep the file wherever you like."
+        },
+        {
+          "type": "subtitle",
+          "text": "Exporting"
+        },
+        {
+          "type": "item",
+          "text": "Preferences → Backup → Export Backup. On desktop a save dialog opens; on mobile the system share sheet lets you save the file or pass it to another app."
+        },
+        {
+          "type": "item",
+          "text": "The file is named hemiola_backup, followed by the date and time, and ends in .json."
+        },
+        {
+          "type": "subtitle",
+          "text": "Restoring"
+        },
+        {
+          "type": "item",
+          "text": "Preferences → Backup → Restore From File, then choose a backup file. A confirmation says what will happen before anything changes."
+        },
+        {
+          "type": "item",
+          "text": "The preset groups contained in the file replace the ones on the device. Recordings are merged: for each one the most recent version is kept."
+        },
+        {
+          "type": "item",
+          "text": "Settings tied to the device — audio, calibration, MIDI devices — are not restored, so a backup made on one device can be restored on another."
+        },
+        {
+          "type": "item",
+          "text": "Plugins saved from a file are restored too. The confirmation says how many the file contains."
+        },
+        {
+          "type": "note",
+          "text": "The full version is not part of a backup: it comes back from the store, with Restore Purchases."
+        }
+      ]
+    },
+    {
+      "id": "Local Plugins",
+      "title": "Local Plugins",
+      "icon": "extension",
+      "entries": [
+        {
+          "type": "para",
+          "text": "A device plugin tells Hemiola how to configure a MIDI instrument. Besides the plugins included with the app, you can load one from a file and keep it on your device."
+        },
+        {
+          "type": "subtitle",
+          "text": "Loading A Plugin"
+        },
+        {
+          "type": "item",
+          "text": "Connect the instrument, long-press the Tools icon in the bottom bar and confirm the Developer Mode dialog."
+        },
+        {
+          "type": "item",
+          "text": "Choose the plugin JSON file. Hemiola checks it: a file that is not a valid plugin is refused with a message."
+        },
+        {
+          "type": "item",
+          "text": "The plugin opens in a sandbox: the MIDI it produces is collected in a queue at the bottom of the screen. Send transmits the queue; Auto-Send To Device sends each message as it is produced."
+        },
+        {
+          "type": "subtitle",
+          "text": "Saving A Plugin"
+        },
+        {
+          "type": "item",
+          "text": "Save Locally keeps the plugin on the device. From then on it is loaded at every start and used for the instruments it recognises."
+        },
+        {
+          "type": "item",
+          "text": "A saved plugin takes precedence over the one included with the app for the same instrument. The device name is then followed by (Local)."
+        },
+        {
+          "type": "item",
+          "text": "Preferences → Local Plugins lists the saved plugins. Remove deletes one; if the app includes a plugin for the same instrument, that one is used again."
+        },
+        {
+          "type": "item",
+          "text": "Saved plugins are part of the backup file and are deleted by a factory reset."
+        },
+        {
+          "type": "note",
+          "text": "A plugin sends MIDI to your instrument. Load only plugins from sources you trust, and look at the queue before sending."
         }
       ]
     },
@@ -1546,47 +2094,88 @@
       "entries": [
         {
           "type": "para",
-          "text": "The Privacy tab in Cloud Account controls how Hemiola handles anonymous device usage data. No personal data is ever collected or transmitted."
+          "text": "The Privacy tab in Cloud Account controls how Hemiola handles anonymous device usage data. No personal data is ever collected or transmitted.",
+          "grant": "cloud"
         },
         {
           "type": "subtitle",
-          "text": "Anonymous Device Data"
+          "text": "Anonymous Device Data",
+          "grant": "cloud"
         },
         {
           "type": "para",
-          "text": "When enabled, Hemiola reports anonymous statistics about the MIDI devices you connect — such as device name, firmware version, and connection type. This data is used to prioritise plugin development and improve compatibility."
+          "text": "When enabled, Hemiola reports anonymous statistics about the MIDI devices you connect — such as device name, firmware version, and connection type. This data is used to prioritise plugin development and improve compatibility.",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Data is always hashed and anonymised — it cannot be traced back to you"
+          "text": "Data is always hashed and anonymised — it cannot be traced back to you",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "No preset content, audio, or personal information is ever included"
+          "text": "No preset content, audio, or personal information is ever included",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "You can opt in or out at any time using the toggle in the Privacy tab"
+          "text": "You can opt in or out at any time using the toggle in the Privacy tab",
+          "grant": "cloud"
         },
         {
           "type": "subtitle",
-          "text": "Known Devices"
+          "text": "Known Devices",
+          "grant": "cloud"
         },
         {
           "type": "para",
-          "text": "The Known Devices list shows the devices whose anonymous data has been reported to the server. You can review them, and delete all reported data if you wish."
+          "text": "The Known Devices list shows the devices whose anonymous data has been reported to the server. You can review them, and delete all reported data if you wish.",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Tap Delete All to permanently remove all device data from the server"
+          "text": "Tap Delete All to permanently remove all device data from the server",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "After deletion the list will be empty until new data is reported (if sharing is enabled)"
+          "text": "After deletion the list will be empty until new data is reported (if sharing is enabled)",
+          "grant": "cloud"
         },
         {
           "type": "note",
-          "text": "You are shown a consent dialog the first time you sign in. Your choice is saved, but you can always change it in the Privacy tab."
+          "text": "You are shown a consent dialog the first time you sign in. Your choice is saved, but you can always change it in the Privacy tab.",
+          "grant": "cloud"
+        },
+        {
+          "type": "para",
+          "text": "Hemiola collects no personal data. Your settings, presets and recordings stay on your device.",
+          "grant": "standalone"
+        },
+        {
+          "type": "subtitle",
+          "text": "What Leaves Your Device",
+          "grant": "standalone"
+        },
+        {
+          "type": "item",
+          "text": "Content updates: the app asks our server for updated files (sound fonts, device plugins, help, presets, tips). The requests carry no data about you; as with any connection, the server sees your network address.",
+          "grant": "standalone"
+        },
+        {
+          "type": "item",
+          "text": "Audio calibration: after each calibration the app sends an anonymous result — a random identifier of the installation, platform, device model, region, measured latency and audio performance figures. It helps improve the app on the devices people actually use.",
+          "grant": "standalone"
+        },
+        {
+          "type": "item",
+          "text": "Purchases: buying or restoring the full version is handled by the App Store or Google Play.",
+          "grant": "standalone"
+        },
+        {
+          "type": "note",
+          "text": "These are the only connections the app makes to our server. No preset, recording or audio leaves your device unless you export it yourself.",
+          "grant": "standalone"
         }
       ]
     },
@@ -1699,10 +2288,6 @@
         },
         {
           "type": "item",
-          "text": "On Android, grant the RECORD_AUDIO permission. Without it, the latency measurement cannot run."
-        },
-        {
-          "type": "item",
           "text": "Re-run calibration after connecting or disconnecting audio hardware — the native sample rate may change."
         }
       ]
@@ -1724,10 +2309,6 @@
         {
           "type": "para",
           "text": "Tap the LIVE button on the Home screen to open the Live Mode dialog. The checklist shows the current status of your setup. When all checks pass (or only warnings are present), tap Activate."
-        },
-        {
-          "type": "item",
-          "text": "On Android, Activate requests exclusive Audio Focus, preventing other apps from playing audio and muting WhatsApp, music players, and similar interruptions."
         },
         {
           "type": "item",
@@ -1771,7 +2352,7 @@
         },
         {
           "type": "para",
-          "text": "Tap the ACTIVE button to reopen the dialog, then tap Deactivate. On Android this releases the Audio Focus, allowing other apps to play audio again."
+          "text": "Tap the ACTIVE button to reopen the dialog, then tap Deactivate."
         },
         {
           "type": "subtitle",
@@ -1779,7 +2360,7 @@
         },
         {
           "type": "para",
-          "text": "Even with Live Mode active, certain system events can interrupt audio on Android. Hemiola handles these gracefully: all active notes are silenced immediately (MIDI Panic Soft) and a non-blocking banner appears."
+          "text": "Even with Live Mode active, certain system events can interrupt audio. Hemiola handles these gracefully: all active notes are silenced immediately (MIDI Panic Soft) and a non-blocking banner appears."
         },
         {
           "type": "note",

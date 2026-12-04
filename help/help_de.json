@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "language": "de",
   "sections": [
     {
@@ -13,11 +13,23 @@
         },
         {
           "type": "para",
-          "text": "Hemiola ist auf Mobilgeräten kostenlos. Die kostenlose Version erlaubt bis zu 3 Presets pro Abschnitt. Die Pro-Version (einmaliger In-App-Kauf) hebt diese Beschränkung auf. Cloud-Funktionen erfordern ein kostenloses oder kostenpflichtiges Cloud-Konto."
+          "text": "Hemiola ist auf Mobilgeräten kostenlos. Die kostenlose Version erlaubt bis zu 3 Presets pro Abschnitt. Die Pro-Version (einmaliger In-App-Kauf) hebt diese Beschränkung auf. Cloud-Funktionen erfordern ein kostenloses oder kostenpflichtiges Cloud-Konto.",
+          "grant": "cloud"
         },
         {
           "type": "para",
-          "text": "Cloud-Funktionen umfassen automatisches Backup, Preset-Synchronisation zwischen Geräten, eine Community-Bibliothek zum Durchsuchen und Veröffentlichen geteilter Presets, Lesezeichen-Synchronisation, Push-Benachrichtigungen und ein öffentliches Profil."
+          "text": "Hemiola ist kostenlos. Die kostenlose Version speichert bis zu 3 Presets pro Gruppe. Ein einmaliger Kauf schaltet die Vollversion frei, die diese Begrenzung aufhebt und den Live-Modus sowie den Export von Sequenzen hinzufügt – siehe Abschnitt Vollversion.",
+          "grant": "standalone"
+        },
+        {
+          "type": "para",
+          "text": "Cloud-Funktionen umfassen automatisches Backup, Preset-Synchronisation zwischen Geräten, eine Community-Bibliothek zum Durchsuchen und Veröffentlichen geteilter Presets, Lesezeichen-Synchronisation, Push-Benachrichtigungen und ein öffentliches Profil.",
+          "grant": "cloud"
+        },
+        {
+          "type": "para",
+          "text": "Alles läuft auf deinem Gerät. Deine Einstellungen, Presets und Aufnahmen bleiben dort, und du kannst sie in einer Backup-Datei sichern – siehe Abschnitt Backup.",
+          "grant": "standalone"
         },
         {
           "type": "subtitle",
@@ -38,7 +50,7 @@
         },
         {
           "type": "item",
-          "text": "Abschnitte mit Preset-Unterstützung: Klaviertastatur (Tonleiter, Scroll-Position, Druckempfindlichkeit, haptisches Feedback), Sound (Analog-Synth + Effekte), Config Tool-Geräteseiten und MIDI Mapper (vollständige Zuordnungsliste mit Aktiv/Inaktiv-Status)."
+          "text": "Abschnitte mit Preset-Unterstützung: Sound (Analog-Synth + Effekte), Config Tool-Geräteseiten und MIDI Mapper (vollständige Zuordnungsliste mit Aktiv/Inaktiv-Status)."
         },
         {
           "type": "note",
@@ -58,11 +70,18 @@
         },
         {
           "type": "item",
-          "text": "Glocken-Symbol (Push-Benachrichtigungen) → für angemeldete Benutzer und Gäste sichtbar; zeigt die Anzahl der ungelesenen Nachrichten mit einem roten Badge."
+          "text": "Glocken-Symbol (Push-Benachrichtigungen) → für angemeldete Benutzer und Gäste sichtbar; zeigt die Anzahl der ungelesenen Nachrichten mit einem roten Badge.",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Community-Bibliothek-Symbol (Wolke) → öffnet die geteilte Preset-Bibliothek, in der Sie Presets der Community durchsuchen, anwenden, importieren und als Lesezeichen speichern können. Es erscheint grau mit einem Balken, wenn die App offline ist."
+          "text": "Community-Bibliothek-Symbol (Wolke) → öffnet die geteilte Preset-Bibliothek, in der Sie Presets der Community durchsuchen, anwenden, importieren und als Lesezeichen speichern können. Es erscheint grau mit einem Balken, wenn die App offline ist.",
+          "grant": "cloud"
+        },
+        {
+          "type": "item",
+          "text": "Symbol der Preset-Bibliothek → öffnet die Bibliothek der mit Hemiola gelieferten Sounds und Drum-Patterns, in der du Presets durchsuchen, vorhören, anwenden und importieren kannst. Siehe Abschnitt Preset-Bibliothek.",
+          "grant": "standalone"
         },
         {
           "type": "item",
@@ -90,7 +109,7 @@
         },
         {
           "type": "item",
-          "text": "Link-Symbol (Config Tool) → farbig, wenn ein unterstütztes Gerät angeschlossen ist; langes Drücken öffnet das Geräteauswahlmenü."
+          "text": "Werkzeuge-Symbol → öffnet den Werkzeuge-Bereich mit den Tabs Gerät, Step-Sequencer und anderen. Ein kleines Link-Symbol wird eingeblendet, wenn ein unterstütztes Gerät verbunden ist. Langes Drücken aktiviert den Plugin-Developer/Sandbox-Modus."
         },
         {
           "type": "item",
@@ -132,11 +151,11 @@
         },
         {
           "type": "item",
-          "text": "Store-Updates (App Store / Play Store): neue Funktionen und Fehlerbehebungen"
+          "text": "Store-Updates: neue Funktionen und Fehlerbehebungen"
         },
         {
           "type": "item",
-          "text": "In-App-Updates: eingebettete SoundFont-Dateien, neue Config-Tool-Plugin-Seiten, lokalisierte Hilfeinhalte und weitere Assets. Sie werden über den Hemiola-Cloud-Server bereitgestellt, ohne ein Store-Update zu benötigen."
+          "text": "In-App-Updates: eingebettete SoundFont-Dateien, neue Config-Tool-Plugin-Seiten, lokalisierte Hilfeinhalte und weitere Assets. Sie werden über den Hemiola-Server bereitgestellt, ohne ein Store-Update zu benötigen."
         },
         {
           "type": "item",
@@ -152,10 +171,11 @@
       "id": "Cloud Account",
       "title": "Cloud-Konto",
       "icon": "account_circle",
+      "grant": "cloud",
       "entries": [
         {
           "type": "para",
-          "text": "Melden Sie sich an oder erstellen Sie ein Konto auf hemiola.app, oder direkt über den Startbildschirm, indem Sie die Cloud-Konto-Schaltfläche antippen. Kostenpflichtige Stufen werden über den Plattform-Store (App Store, Google Play, Microsoft Store) verwaltet."
+          "text": "Melden Sie sich an oder erstellen Sie ein Konto auf hemiola.app, oder direkt über den Startbildschirm, indem Sie die Cloud-Konto-Schaltfläche antippen. Kostenpflichtige Stufen werden über den App Store verwaltet."
         },
         {
           "type": "subtitle",
@@ -163,11 +183,11 @@
         },
         {
           "type": "table",
-          "text": "Funktion|Kostenlose App|Pro App|Cloud Kostenlos|Cloud Pro\nKlaviertastatur|✓|✓|✓|✓\nDrum-Pads|✓|✓|✓|✓\nAnalog- & SoundFont-Synthesizer|✓|✓|✓|✓\nStep-Sequencer|✓|✓|✓|✓\nPresets pro Abschnitt|max. 3|Unbegrenzt|max. 3|Unbegrenzt\nCommunity-Bibliothek durchsuchen|✓|✓|✓|✓\nPresets der Community herunterladen|—|✓|—|✓\nEigene Presets teilen|-|-|-|✓\nConfig Tool & MIDI (mobil)|✓|✓|✓|✓\nConfig Tool & MIDI (Desktop)|—|—|-|✓\nLive-Modus (mobil)|—|✓|—|✓\nLive-Modus (Desktop)|—|—|—|✓\nEinstellungssicherung|—|—|Nur aktuell|✓\nSicherungs-Snapshots|—|—|-|bis zu 10\nMehrgeräte-Synchronisierung|—|—|bis zu 2|bis zu 5"
+          "text": "Funktion|Kostenlose App|Pro App|Cloud Kostenlos|Cloud Pro\nKlaviertastatur|✓|✓|✓|✓\nDrum-Pads|✓|✓|✓|✓\nAnalog- & SoundFont-Synthesizer|✓|✓|✓|✓\nStep-Sequencer (mobil)|✓|✓|✓|✓\nStep-Sequencer (Desktop)|—|—|—|✓\nPresets pro Abschnitt|max. 3|Unbegrenzt|max. 3|Unbegrenzt\nCommunity-Bibliothek durchsuchen|✓|✓|✓|✓\nPresets der Community herunterladen|—|✓|—|✓\nEigene Presets teilen|-|-|-|✓\nConfig Tool & MIDI (mobil)|✓|✓|✓|✓\nConfig Tool & MIDI (Desktop)|—|—|-|✓\nLive-Modus (mobil)|—|✓|—|✓\nLive-Modus (Desktop)|—|—|—|✓\nEinstellungssicherung|—|—|Nur aktuell|✓\nSicherungs-Snapshots|—|—|-|bis zu 10\nMehrgeräte-Synchronisierung|—|—|bis zu 2|bis zu 5"
         },
         {
           "type": "note",
-          "text": "App Pro = einmaliger In-App-Kauf (iOS/Android). Cloud Pro ist ein wiederkehrendes Abonnement (monatlich oder jährlich). Alle Stufen umfassen volles Klavier und vollständigen Sound Generator."
+          "text": "App Pro = einmaliger In-App-Kauf. Cloud Pro ist ein wiederkehrendes Abonnement (monatlich oder jährlich). Alle Stufen umfassen volles Klavier und vollständigen Sound Generator."
         },
         {
           "type": "subtitle",
@@ -267,7 +287,7 @@
         },
         {
           "type": "item",
-          "text": "Der Gerätename wird automatisch basierend auf der Plattform gesetzt (iOS, Android, macOS, usw.)"
+          "text": "Der Gerätename wird automatisch basierend auf der verwendeten Plattform gesetzt"
         },
         {
           "type": "item",
@@ -312,6 +332,62 @@
       ]
     },
     {
+      "id": "Full Version",
+      "title": "Vollversion",
+      "icon": "workspace_premium",
+      "grant": "standalone",
+      "entries": [
+        {
+          "type": "para",
+          "text": "Hemiola ist kostenlos nutzbar. Ein einmaliger Kauf schaltet die Vollversion frei: Es gibt nichts zu verlängern und keine Registrierung."
+        },
+        {
+          "type": "subtitle",
+          "text": "Kostenlose Version Und Vollversion"
+        },
+        {
+          "type": "table",
+          "text": "Funktion|Kostenlos|Vollversion\nPiano, Drum Pads, Synths, Effekte|✓|✓\nStep-Sequencer|✓|✓\nKonfigurationswerkzeug & MIDI|✓|✓\nPreset-Bibliothek|✓|✓\nBackup in Datei|✓|✓\nPresets pro Gruppe|max. 3|Unbegrenzt\nGespeicherte Aufnahmen (Notepad)|max. 3|Unbegrenzt\nLänge einer Aufnahme (Notepad)|30 s|5 min\nSequencer-Export (MIDI, Audio)|—|✓\nLive-Modus|—|✓"
+        },
+        {
+          "type": "note",
+          "text": "Die Begrenzung auf 3 Presets pro Gruppe schließt das Standard-Preset ein. Presets, die aus der Preset-Bibliothek oder aus einer Datei importiert werden, zählen mit."
+        },
+        {
+          "type": "subtitle",
+          "text": "Kauf"
+        },
+        {
+          "type": "item",
+          "text": "Öffne das Fenster Hemiola-Version vom Startbildschirm aus oder tippe in einem Dialog, der die Vollversion erwähnt, auf Upgrade-Optionen…."
+        },
+        {
+          "type": "item",
+          "text": "Der Kauf läuft über den App Store (iPhone, iPad, Mac) oder Google Play (Android), zum dort angezeigten Preis. Bezahlt wird einmal."
+        },
+        {
+          "type": "item",
+          "text": "Unter Windows kann die Vollversion noch nicht gekauft werden."
+        },
+        {
+          "type": "subtitle",
+          "text": "Einen Kauf Wiederherstellen"
+        },
+        {
+          "type": "item",
+          "text": "Käufe wiederherstellen, im selben Fenster, holt einen Kauf zurück, der mit demselben App-Store- oder Google-Play-Benutzer getätigt wurde: nach einer Neuinstallation, auf einem neuen Gerät oder nach dem Zurücksetzen auf Werkseinstellungen."
+        },
+        {
+          "type": "item",
+          "text": "Beim Start prüft Hemiola den Kauf selbstständig beim Store. Ohne Netzwerkverbindung bleibt die Vollversion freigeschaltet."
+        },
+        {
+          "type": "note",
+          "text": "Ein Kauf gehört zum Store-Benutzer, nicht zum Gerät. Ein Kauf im App Store ist bei Google Play nicht verfügbar und umgekehrt."
+        }
+      ]
+    },
+    {
       "id": "Scenes",
       "title": "Szenen",
       "icon": "theaters",
@@ -346,7 +422,13 @@
         },
         {
           "type": "note",
-          "text": "Szenen werden nicht mit der Cloud-Community geteilt — sie sind lokal auf Ihrem Gerät und werden mit Ihrer regulären Einstellungssicherung gesichert (Cloud Pro)."
+          "text": "Szenen werden nicht mit der Cloud-Community geteilt — sie sind lokal auf Ihrem Gerät und werden mit Ihrer regulären Einstellungssicherung gesichert (Cloud Pro).",
+          "grant": "cloud"
+        },
+        {
+          "type": "note",
+          "text": "Szenen bleiben auf deinem Gerät. Sie sind in der Backup-Datei enthalten (Einstellungen → Backup).",
+          "grant": "standalone"
         },
         {
           "type": "subtitle",
@@ -371,10 +453,6 @@
         {
           "type": "item",
           "text": "Geräte-Plugin-Parameter (wenn ein Gerät über das Config Tool verbunden ist)"
-        },
-        {
-          "type": "note",
-          "text": "Die Klaviertastatur-Einstellungen (Zoom, Scroll-Position, Druck, Haptik) werden in separaten Piano-Presets gespeichert und sind NICHT in einer Szene enthalten."
         }
       ]
     },
@@ -385,7 +463,7 @@
       "entries": [
         {
           "type": "para",
-          "text": "Hemiolaas Tastatur erstreckt sich über 7 Oktaven mit Druckempfindlichkeit (auf iOS und kompatiblen Android-Geräten) und Multi-Touch-Akkordunterstützung."
+          "text": "Hemiolaas Tastatur erstreckt sich über 7 Oktaven mit Druckempfindlichkeit (auf kompatiblen Geräten) und Multi-Touch-Akkordunterstützung."
         },
         {
           "type": "para",
@@ -401,7 +479,7 @@
         },
         {
           "type": "item",
-          "text": "Wenn ausreichend Platz vorhanden ist (Tablet, Desktop oder breitere Smartphone-Layouts), werden die Tab-Leiste und der Abschnittsname / Hilfe-Link unter der Tastatur angezeigt."
+          "text": "Wenn ausreichend Platz vorhanden ist (Tablet, Desktop oder breitere Smartphone-Layouts), werden die Tab-Leiste und der Abschnittsname unter der Tastatur angezeigt."
         },
         {
           "type": "subtitle",
@@ -432,12 +510,8 @@
           "text": "Mitte-Symbol: Zoom auf Standard zurücksetzen; langes Drücken zum Zentrieren der aktiven Oktave"
         },
         {
-          "type": "item",
-          "text": "Preset-Symbol: Klaviertastatur-Konfigurationen speichern und abrufen (Tonleiter, Scroll-Position, Druckempfindlichkeit, haptisches Feedback). Das Anwenden eines Presets zeichnet die Tastatur sofort mit dem gespeicherten Zoom-Level und der Scroll-Position neu."
-        },
-        {
           "type": "note",
-          "text": "Windows-Tablets: Für die beste Spielbarkeit deaktivieren Sie in den Windows-Einstellungen die Systemoption \"Drei- und Vierfinger-Touchbewegung\", um Gestenkonflikte beim Spielen zu vermeiden."
+          "text": "Windows-Tablets: Für die beste Spielbarkeit deaktivieren Sie in den Windows-Einstellungen die Systemoption \"Drei- und Vierfinger-Touchbewegung\", um Gestenkonflikte beim Spielen zu vermeiden. iPad: Für unterbrechungsfreies Mehrfinger-Spielen deaktiviere Vier-/Fünf-Finger-Gesten in den Einstellungen."
         }
       ]
     },
@@ -491,12 +565,8 @@
           "text": "Stummschalten / Leiser / Lauter: Hauptausgabelautstärke steuern."
         },
         {
-          "type": "item",
-          "text": "Hilfe-Symbol (oben rechts): diesen Hilfeabschnitt öffnen."
-        },
-        {
           "type": "note",
-          "text": "Windows-Tablets: Für die beste Spielbarkeit deaktivieren Sie in den Windows-Einstellungen die Systemoption \"Drei- und Vierfinger-Touchbewegung\", um Gestenkonflikte beim Spielen zu vermeiden."
+          "text": "Windows-Tablets: Für die beste Spielbarkeit deaktivieren Sie in den Windows-Einstellungen die Systemoption \"Drei- und Vierfinger-Touchbewegung\", um Gestenkonflikte beim Spielen zu vermeiden. iPad: Für unterbrechungsfreies Mehrfinger-Spielen deaktiviere Vier-/Fünf-Finger-Gesten in den Einstellungen."
         }
       ]
     },
@@ -505,6 +575,10 @@
       "title": "Step-Sequencer",
       "icon": "grid_view",
       "entries": [
+        {
+          "type": "note",
+          "text": "Um den Step-Sequencer zu öffnen, tippen Sie auf den Werkzeuge-Tab in der unteren Leiste und wählen Sie dann den Step-Sequencer-Unter-Tab."
+        },
         {
           "type": "para",
           "text": "Der Step-Sequencer hat 16 Schlagzeug-Spuren und eine Melodie / Bass-Spur. Er programmiert bis zu 32 Schritte GM-Percussion und eine monophone Melodielinie. Er läuft im Hintergrund."
@@ -567,7 +641,11 @@
         },
         {
           "type": "item",
-          "text": "BPM (40–240), Schritte (16/32), Takt (4/4·3/4·6/8·5/4), Swing (50–100): Sofort wirksame Parameteränderungen."
+          "text": "BPM (40–240), Schritte (16/32), Swing (0–100, Schritt 5): Sofort wirksame Parameteränderungen."
+        },
+        {
+          "type": "item",
+          "text": "Trim: wenn aktiviert, endet die Schleife beim letzten aktiven Schritt statt immer bis Schritt 16 oder 32 zu laufen. Nützlich für kürzere Pattern."
         },
         {
           "type": "subtitle",
@@ -576,6 +654,22 @@
         {
           "type": "item",
           "text": "Tippen Sie auf den Pattern-Chip, um die Preset-Liste zu öffnen. Raster Löschen: Mülleimer öffnet Dialog mit separaten Checkboxen für Schlagzeug-Spuren und Melodie / Bass."
+        },
+        {
+          "type": "subtitle",
+          "text": "Exportieren"
+        },
+        {
+          "type": "item",
+          "text": "Tippen Sie auf die Schaltfläche Exportieren…, um den Export-Dialog zu öffnen. Wählen Sie MIDI-Datei, um das Pattern als Standard-MIDI-Datei zu speichern, oder Audiodatei, um es als Stereo-WAV mit 44,1 kHz zu rendern."
+        },
+        {
+          "type": "item",
+          "text": "Audio-Export: Wählen Sie die Anzahl der Schleifen (1, 2, 4 oder 8) und tippen Sie auf Audiodatei. Ein Fortschrittsanzeiger erscheint, während der Ton still im Hintergrund gerendert wird. Auf dem Desktop können Sie mit dem Speichern-Dialog den Zielort auswählen; auf Mobilgeräten öffnet sich das Teilen-Menü."
+        },
+        {
+          "type": "item",
+          "text": "MIDI-Export: Die Datei enthält alle Schlagzeug- und Melodiespuren mit dem aktuellen BPM. Auf dem Desktop öffnet sich ein Speichern-Dialog; auf Mobilgeräten öffnet sich das Teilen-Menü."
         }
       ]
     },
@@ -586,7 +680,7 @@
       "entries": [
         {
           "type": "para",
-          "text": "Der Konfigurationswerkzeug-Tab zeigt eine native Oberfläche für das verbundene MIDI-Gerät. Schließen Sie ein unterstütztes Gerät an und tippen Sie auf den Config-Tab zum Konfigurieren."
+          "text": "Der Werkzeuge-Tab enthält mehrere Unter-Tabs: Gerät (native Oberfläche für das verbundene MIDI-Gerät), Step-Sequencer und weitere in Zukunft. Schließen Sie ein unterstütztes Gerät an und tippen Sie auf den Gerät-Unter-Tab zum Konfigurieren."
         },
         {
           "type": "subtitle",
@@ -667,6 +761,254 @@
         {
           "type": "note",
           "text": "Die Hilfeseiten sind ebenfalls Open Source. Sie können Verbesserungen vorschlagen oder Übersetzungen auf GitHub beitragen: https://github.com/MrMep/hemiola-help"
+        }
+      ]
+    },
+    {
+      "id": "Harmonizer",
+      "title": "Harmonizer",
+      "icon": "tune",
+      "grant": "harmonizer",
+      "entries": [
+        {
+          "type": "para",
+          "text": "Der Harmonizer erzeugt bis zu 3 zusätzliche Stimmen in Echtzeit, harmonisiert mit jeder gespielten Note. Die Stimmen folgen einer diatonischen Tonleiter oder einem festen chromatischen Versatz."
+        },
+        {
+          "type": "para",
+          "text": "Um den Harmonizer zu öffnen, tippen Sie auf den Werkzeuge-Tab in der unteren Leiste und wählen Sie dann den Harmonizer-Unter-Tab."
+        },
+        {
+          "type": "subtitle",
+          "text": "Erste Schritte"
+        },
+        {
+          "type": "item",
+          "text": "Aktiviere den Harmonizer mit dem Hauptschalter oben im Panel."
+        },
+        {
+          "type": "item",
+          "text": "Quellgerät — wähle das MIDI-Gerät (oder 'Beliebiges Gerät'), dessen Noten harmonisiert werden."
+        },
+        {
+          "type": "item",
+          "text": "Steuergerät — das MIDI-Gerät, das CC-Nachrichten zur Echtzeit-Steuerung des Harmonizers sendet."
+        },
+        {
+          "type": "subtitle",
+          "text": "Stimmen"
+        },
+        {
+          "type": "para",
+          "text": "3 unabhängige Stimmen (Stimme 1, Stimme 2, Stimme 3), jeweils mit eigenem Intervall, Tonleiter und Grundton."
+        },
+        {
+          "type": "item",
+          "text": "Intervall — von −12 HT (Oktave tiefer) bis +12 HT (Oktave höher). Wähle 'Off', um die Stimme zu deaktivieren."
+        },
+        {
+          "type": "item",
+          "text": "Tonleiter und Grundton — legen die diatonische Tonart fest."
+        },
+        {
+          "type": "item",
+          "text": "Anschlagsstärke — die MIDI-Velocity der harmonisierten Note (0–127). Aktiviere 'Wie Quelle', um die Velocity der eingehenden Note zu übernehmen."
+        },
+        {
+          "type": "subtitle",
+          "text": "Feste Note"
+        },
+        {
+          "type": "para",
+          "text": "Jede Stimme kann auf eine feste Tonhöhe gesperrt werden. Aktiviere den Schalter Feste Note, tippe auf Lernen und spiele die gewünschte Note auf der MIDI-Quelle."
+        },
+        {
+          "type": "subtitle",
+          "text": "Chromatischer Modus"
+        },
+        {
+          "type": "para",
+          "text": "Im chromatischen Modus verwenden alle Stimmen einen festen Halbtonversatz. Die Tonleiter- und Grundton-Auswahl wird ausgeblendet."
+        },
+        {
+          "type": "subtitle",
+          "text": "MIDI Thru"
+        },
+        {
+          "type": "para",
+          "text": "Wenn aktiviert, werden harmonisierte Noten auch an alle angeschlossenen MIDI-Hardware-Geräte weitergeleitet."
+        },
+        {
+          "type": "subtitle",
+          "text": "Tastatur-Feedback"
+        },
+        {
+          "type": "para",
+          "text": "Harmonisierte Noten erscheinen auf der Bildschirmtastatur in verschiedenen Farben: Stimme 1 (Limettengrün), Stimme 2 (Malvenrosa), Stimme 3 (Lavendelblau). Im chromatischen Modus wechseln die Farben in eine Orange-Rot-Familie."
+        },
+        {
+          "type": "subtitle",
+          "text": "Presets"
+        },
+        {
+          "type": "para",
+          "text": "Verwende das Preset-Symbol in der oberen Leiste zum Speichern und Abrufen von Harmonizer-Konfigurationen."
+        },
+        {
+          "type": "subtitle",
+          "text": "Echtzeit-Steuerung (CC)"
+        },
+        {
+          "type": "table",
+          "text": "CC|Parameter\nCC20|Ein/Aus\nCC21|Intervall Stimme 1\nCC22|Intervall Stimme 2\nCC23|Intervall Stimme 3\nCC24|Tonleiter Stimme 1\nCC25|Tonleiter Stimme 2\nCC26|Tonleiter Stimme 3\nCC27|Grundton (geteilt)\nCC28|Chromatischer Modus\nCC29|Akkord-Lernen\nCC30|Stimmen aktivieren (Bitmaske)"
+        }
+      ]
+    },
+    {
+      "id": "Notepad",
+      "title": "Notepad",
+      "icon": "music_note_outlined",
+      "grant": "notepad",
+      "entries": [
+        {
+          "type": "para",
+          "text": "Das Notepad ist ein MIDI-Mehrquellen-Recorder. Es nimmt Noten-Events von jeder aktiven Quelle gleichzeitig auf — Piano Keyboard, Drum Pad, Step Sequencer (Drums und Bass) und externer MIDI In — jede auf ihrer eigenen Spur, zusammen mit einem vollständigen Snapshot aller Synthesizer-, Effekt- und SoundFont-Parameter zum Aufnahmezeitpunkt."
+        },
+        {
+          "type": "para",
+          "text": "Um das Notepad zu öffnen, tippen Sie auf den Werkzeuge-Tab in der unteren Leiste und wählen Sie dann den Notepad-Unter-Tab."
+        },
+        {
+          "type": "subtitle",
+          "text": "Transport"
+        },
+        {
+          "type": "item",
+          "text": "Aufnehmen — tippen Sie, um eine neue Aufnahme zu starten. Alle aktuell aktivierten Quellen werden ab diesem Moment aufgezeichnet. Wenn bereits eine Aufnahme geladen ist, wird die neue Performance als Overdub eingemischt."
+        },
+        {
+          "type": "item",
+          "text": "Stop — beendet die aktuelle Aufnahme oder Wiedergabe und kehrt in den Ruhezustand zurück."
+        },
+        {
+          "type": "item",
+          "text": "Abspielen / Pause — startet die Wiedergabe der geladenen Aufnahme ab der aktuellen Position. Erneut tippen zum Pausieren; auf Stop tippen, um zum Anfang zurückzukehren."
+        },
+        {
+          "type": "subtitle",
+          "text": "Spuren"
+        },
+        {
+          "type": "para",
+          "text": "Das Spurenpanel zeigt eine Zeile pro MIDI-Quelle: Piano Keyboard, Drum Pad, Sequencer Drums, Sequencer Bass und MIDI In. Jede Zeile zeigt den Aktivierungszustand und nach der Aufnahme eine waveform-ähnliche Ereignisdichteleiste."
+        },
+        {
+          "type": "item",
+          "text": "Spureinstellungen — tippen Sie auf die Spurbezeichnung, um ein ausfahrendes Panel mit spurspezifischen Steuerelementen anzuzeigen: Löschen (alle Ereignisse dieser Spur entfernen), Stummschalten (Stille während der Wiedergabe), Solo (nur diese Quelle hören), Aktivieren (in nächste Aufnahme einbeziehen) und einen Lautstärkeregler. Tippen Sie irgendwo auf die Piano-Roll-Fläche, um das Panel zu schließen."
+        },
+        {
+          "type": "item",
+          "text": "Aktivierung — verwenden Sie die Aktivierungsschaltfläche im Spurenpanel, um diese Quelle in die nächste Aufnahme einzubeziehen (oder auszuschließen). Alle leeren Spuren sind standardmäßig aktiviert. Deaktivierte Spuren sind während der Wiedergabe weiterhin hörbar."
+        },
+        {
+          "type": "item",
+          "text": "Overdub — erneut über eine vorhandene Aufnahme aufnehmen. Nur die aktivierten Spuren werden ersetzt; Ereignisse auf deaktivierten Spuren bleiben erhalten. Ein Bestätigungsdialog erscheint, wenn die aktivierten Spuren bereits Daten enthalten."
+        },
+        {
+          "type": "item",
+          "text": "Solo — tippen Sie während der Wiedergabe auf das Solo-Symbol einer Spur, um nur diese Quelle zu hören. Erneut tippen, um den Solo-Modus zu beenden."
+        },
+        {
+          "type": "subtitle",
+          "text": "Zeitlinie & Markierungen"
+        },
+        {
+          "type": "para",
+          "text": "Die Zeitlinienleiste zeigt die gesamte Dauer der geladenen Aufnahme. Zwei Markierungen (Start und Ende) definieren einen Bereich für die Loop-Wiedergabe und das Overdub-Targeting."
+        },
+        {
+          "type": "item",
+          "text": "Ziehen Sie die Startmarkierung (linkes Dreieck) oder die Endmarkierung (rechtes Dreieck), um den Loop-Bereich festzulegen. Auf Touchscreens erleichtert ein großzügiger Treffbereich das Ziehen."
+        },
+        {
+          "type": "item",
+          "text": "Loop-Umschalter — wenn der Loop-Modus aktiviert ist, wird die Wiedergabe kontinuierlich im markierten Bereich wiederholt. Die Aufnahme im Loop-Modus überlagert bei jedem Durchgang nur das markierte Fenster."
+        },
+        {
+          "type": "subtitle",
+          "text": "Notizenliste"
+        },
+        {
+          "type": "para",
+          "text": "Tippen Sie auf das Preset-Symbol in der App-Leiste, um die Notizenliste zu öffnen, die alle gespeicherten Aufnahmen anzeigt."
+        },
+        {
+          "type": "item",
+          "text": "Speichern — tippen Sie auf das Preset-Symbol in der App-Leiste, um die Notizenliste zu öffnen. Wenn eine neue, nicht gespeicherte Aufnahme vorhanden ist, zeigt der Dialog eine Schaltfläche \"Neu hinzufügen\": tippen Sie darauf, um die Aufnahme zu benennen und dauerhaft zu speichern. Die kostenlose Version kann bis zu 3 Aufnahmen speichern; die Vollversion hat keine Begrenzung."
+        },
+        {
+          "type": "item",
+          "text": "Laden — tippen Sie auf eine Aufnahme in der Liste, um sie in den Editor zu laden. Nicht gespeicherte Änderungen erfordern eine Bestätigung."
+        },
+        {
+          "type": "item",
+          "text": "Umbenennen — tippen Sie auf das Bearbeitungssymbol (Bleistift) auf einer Aufnahme-Kachel, um sie umzubenennen."
+        },
+        {
+          "type": "item",
+          "text": "Löschen — tippen Sie auf das Löschsymbol (Papierkorb) auf einer Aufnahme-Kachel. Ein Bestätigungsdialog verhindert versehentliches Löschen."
+        },
+        {
+          "type": "subtitle",
+          "text": "Exportieren"
+        },
+        {
+          "type": "item",
+          "text": "Tippen Sie auf das Exportsymbol auf einer Notiz-Kachel, um den Exportdialog zu öffnen. Wählen Sie MIDI-Datei oder Audiodatei."
+        },
+        {
+          "type": "item",
+          "text": "MIDI-Datei — exportiert eine Standard-MIDI-Datei mit einer Spur pro aufgezeichneter Quelle, unter Beibehaltung von Kanälen, Anschlagsstärken und dem aktuellen BPM. Auf dem Desktop öffnet sich ein Speicherdialog; auf Mobilgeräten erscheint das System-Freigabeblatt."
+        },
+        {
+          "type": "item",
+          "text": "Audiodatei — Gemischt: rendert alle nicht stummgeschalteten Spuren zusammen als eine einzelne Stereo-WAV mit 44,1 kHz. Einzelne Spuren (ZIP): rendert jede Spur einzeln und bündelt die WAV-Dateien in ein ZIP-Archiv. Die Einzelspuren-Option ist nur verfügbar, wenn mindestens zwei Spuren Ereignisse enthalten."
+        },
+        {
+          "type": "note",
+          "text": "Der Audioexport wird im Hintergrund lautlos mit dem aktuellen Sound-Generator-Patch gerendert. Während des Renderns wird ein Fortschrittsanzeiger angezeigt."
+        },
+        {
+          "type": "subtitle",
+          "text": "Community-Bibliothek",
+          "grant": "cloud"
+        },
+        {
+          "type": "para",
+          "text": "Eine Aufnahme kann in der Community-Bibliothek veröffentlicht werden, damit andere Benutzer sie durchsuchen, in der Vorschau hören und importieren können.",
+          "grant": "cloud"
+        },
+        {
+          "type": "item",
+          "text": "Tippen Sie auf das Veröffentlichungssymbol (Globus) auf einer Aufnahme-Kachel, um den Veröffentlichungsdialog zu öffnen. Der Notepad-Abschnitt ist vorausgewählt; Sie können weitere Abschnitte (Sound, Gerät, Sequenz, Harmonizer) in dasselbe Preset einbeziehen oder ausschließen.",
+          "grant": "cloud"
+        },
+        {
+          "type": "item",
+          "text": "Verwenden Sie in der Community-Bibliothek den Notes-Filterchip, um veröffentlichte Notepad-Presets zu durchsuchen. Das Anwenden eines Presets lädt die Aufnahme als ausstehende Notiz; das Importieren speichert sie direkt in Ihrer Notizenliste.",
+          "grant": "cloud"
+        },
+        {
+          "type": "subtitle",
+          "text": "Tastaturkürzel (Desktop)"
+        },
+        {
+          "type": "table",
+          "text": "Taste|Aktion\nLeertaste|Abspielen / Pause\nR|Aufnahme umschalten"
+        },
+        {
+          "type": "note",
+          "text": "Kürzel sind nur aktiv, wenn der Notepad-Tab geöffnet ist und kein Textfeld den Fokus hat. Kombinationen mit Shift werden an den Step Sequencer weitergeleitet."
         }
       ]
     },
@@ -1250,6 +1592,7 @@
       "id": "Community Library",
       "title": "Community-Bibliothek",
       "icon": "cloud_queue",
+      "grant": "cloud",
       "entries": [
         {
           "type": "para",
@@ -1398,9 +1741,74 @@
       ]
     },
     {
+      "id": "Preset Library",
+      "title": "Preset-Bibliothek",
+      "icon": "library_music",
+      "grant": "standalone",
+      "entries": [
+        {
+          "type": "para",
+          "text": "Die Preset-Bibliothek enthält die Sounds und Drum-Patterns, die mit Hemiola geliefert werden. Sie funktioniert ohne Netzwerkverbindung."
+        },
+        {
+          "type": "subtitle",
+          "text": "Durchsuchen"
+        },
+        {
+          "type": "item",
+          "text": "Öffne sie über das Bibliothekssymbol in der oberen Leiste oder über das Control Center."
+        },
+        {
+          "type": "item",
+          "text": "Wähle ein Paket oder Alle Pakete. Filtere nach Typ (Sound, Sequencer) und suche nach Name, Beschreibung oder Schlagwort."
+        },
+        {
+          "type": "item",
+          "text": "Öffne ein Preset, um die Beschreibung zu lesen, und höre es mit Vorschau an, ohne deinen aktuellen Sound zu ändern."
+        },
+        {
+          "type": "subtitle",
+          "text": "Anwenden Und Importieren"
+        },
+        {
+          "type": "item",
+          "text": "Anwenden lädt das Preset sofort in die App, ohne es zu speichern. Bei ungespeicherten Änderungen wirst du vorher gefragt, was damit geschehen soll."
+        },
+        {
+          "type": "item",
+          "text": "Importieren speichert das Preset unter einem Namen deiner Wahl bei deinen eigenen, ohne zu ändern, was gerade klingt. Ein Sound wird als Preset des Analog-Synths zusammen mit seinen Effekten gespeichert, ein Drum-Pattern als Preset des Step-Sequencers."
+        },
+        {
+          "type": "note",
+          "text": "Anwenden kann jeder. Importieren zählt zur Begrenzung der kostenlosen Version: 3 Presets pro Gruppe, das Standard-Preset eingeschlossen."
+        },
+        {
+          "type": "subtitle",
+          "text": "Preset-Dateien"
+        },
+        {
+          "type": "item",
+          "text": "Preset Exportieren…, in der Preset-Liste, speichert das aktuelle Preset in einer Datei, die du an andere Hemiola-Nutzer senden oder als Kopie aufbewahren kannst."
+        },
+        {
+          "type": "item",
+          "text": "Aus Datei Importieren…, in der Preset-Liste und in der Bibliothek, öffnet eine Preset-Datei und lässt dich ihren Inhalt anwenden oder importieren."
+        },
+        {
+          "type": "subtitle",
+          "text": "Credits"
+        },
+        {
+          "type": "para",
+          "text": "Die Drum-Patterns des Pakets Pocket Operations sind © Pocket Operations - https://shittyrecording.studio/"
+        }
+      ]
+    },
+    {
       "id": "PushNotifications",
       "title": "Push-Benachrichtigungen",
       "icon": "notifications_none",
+      "grant": "cloud",
       "entries": [
         {
           "type": "para",
@@ -1475,6 +1883,10 @@
         },
         {
           "type": "item",
+          "text": "Querformat Sperren / Hochformat Sperren: sperrt die Anzeige in der aktuellen Ausrichtung und verhindert automatische Rotation."
+        },
+        {
+          "type": "item",
           "text": "Autopilot Steuerelemente: automatisch zu betroffenen Steuerelementen navigieren, wenn MIDI-Parameter über integrierte Zuordnungen sich ändern."
         },
         {
@@ -1483,11 +1895,13 @@
         },
         {
           "type": "subtitle",
-          "text": "Cloud"
+          "text": "Cloud",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Angemeldet bleiben: wenn aktiviert, bleibt die Anmeldung sitzungsübergreifend erhalten."
+          "text": "Angemeldet bleiben: wenn aktiviert, bleibt die Anmeldung sitzungsübergreifend erhalten.",
+          "grant": "cloud"
         },
         {
           "type": "subtitle",
@@ -1511,15 +1925,141 @@
         },
         {
           "type": "subtitle",
+          "text": "Lokale Plugins"
+        },
+        {
+          "type": "item",
+          "text": "Listet die Geräte-Plugins auf, die du aus einer Datei gespeichert hast, jeweils mit der Schaltfläche Entfernen. Der Bereich erscheint, sobald mindestens ein Plugin gespeichert ist. Siehe Abschnitt Lokale Plugins."
+        },
+        {
+          "type": "subtitle",
+          "text": "Backup"
+        },
+        {
+          "type": "item",
+          "text": "Backup Exportieren speichert deine Einstellungen, Presets, Aufnahmen und lokalen Plugins in einer Datei; Aus Datei Wiederherstellen spielt ein Backup zurück. Siehe Abschnitt Backup."
+        },
+        {
+          "type": "subtitle",
           "text": "Werkseinstellungen"
         },
         {
           "type": "para",
-          "text": "Löscht alle gespeicherten Einstellungen, Presets und die Cloud-Geräteregistrierung. Die App wird geschlossen und startet beim nächsten Mal frisch."
+          "text": "Löscht alle gespeicherten Einstellungen, Presets und die Cloud-Geräteregistrierung. Die App wird geschlossen und startet beim nächsten Mal frisch.",
+          "grant": "cloud"
+        },
+        {
+          "type": "para",
+          "text": "Löscht alle gespeicherten Einstellungen, Presets, Aufnahmen und lokalen Plugins. Die App wird geschlossen und startet beim nächsten Mal frisch.",
+          "grant": "standalone"
         },
         {
           "type": "note",
-          "text": "Das Zurücksetzen auf Werkseinstellungen kann nicht rückgängig gemacht werden. Ihr Cloud-Konto und veröffentlichte Presets sind nicht betroffen — nur die lokalen Daten auf diesem Gerät werden gelöscht."
+          "text": "Das Zurücksetzen auf Werkseinstellungen kann nicht rückgängig gemacht werden. Ihr Cloud-Konto und veröffentlichte Presets sind nicht betroffen — nur die lokalen Daten auf diesem Gerät werden gelöscht.",
+          "grant": "cloud"
+        },
+        {
+          "type": "note",
+          "text": "Das Zurücksetzen auf Werkseinstellungen kann nicht rückgängig gemacht werden. Exportiere vorher ein Backup, wenn du deine Daten behalten möchtest. Der Kauf der Vollversion geht nicht verloren: Stelle ihn danach mit Käufe wiederherstellen wieder her.",
+          "grant": "standalone"
+        }
+      ]
+    },
+    {
+      "id": "Backup",
+      "title": "Backup",
+      "icon": "save_alt",
+      "entries": [
+        {
+          "type": "para",
+          "text": "Ein Backup ist eine Datei mit dem Zustand der App: Einstellungen, Presets, Aufnahmen und die Plugins, die du aus einer Datei gespeichert hast. Du bewahrst die Datei auf, wo du möchtest."
+        },
+        {
+          "type": "subtitle",
+          "text": "Exportieren"
+        },
+        {
+          "type": "item",
+          "text": "Einstellungen → Backup → Backup Exportieren. Am Desktop öffnet sich ein Speichern-Dialog; auf Mobilgeräten kannst du die Datei über das Teilen-Menü des Systems speichern oder an eine andere App übergeben."
+        },
+        {
+          "type": "item",
+          "text": "Die Datei heißt hemiola_backup, gefolgt von Datum und Uhrzeit, und endet auf .json."
+        },
+        {
+          "type": "subtitle",
+          "text": "Wiederherstellen"
+        },
+        {
+          "type": "item",
+          "text": "Einstellungen → Backup → Aus Datei Wiederherstellen, dann eine Backup-Datei auswählen. Eine Bestätigung sagt, was geschieht, bevor sich etwas ändert."
+        },
+        {
+          "type": "item",
+          "text": "Die in der Datei enthaltenen Preset-Gruppen ersetzen die auf dem Gerät. Aufnahmen werden zusammengeführt: Von jeder bleibt die neueste Version erhalten."
+        },
+        {
+          "type": "item",
+          "text": "Gerätebezogene Einstellungen (Audio, Kalibrierung, MIDI-Geräte) werden nicht wiederhergestellt. So lässt sich ein Backup von einem Gerät auf einem anderen wiederherstellen."
+        },
+        {
+          "type": "item",
+          "text": "Aus einer Datei gespeicherte Plugins werden ebenfalls wiederhergestellt. Die Bestätigung nennt, wie viele die Datei enthält."
+        },
+        {
+          "type": "note",
+          "text": "Die Vollversion ist nicht Teil des Backups: Sie kommt über Käufe wiederherstellen aus dem Store zurück."
+        }
+      ]
+    },
+    {
+      "id": "Local Plugins",
+      "title": "Lokale Plugins",
+      "icon": "extension",
+      "entries": [
+        {
+          "type": "para",
+          "text": "Ein Geräte-Plugin sagt Hemiola, wie ein MIDI-Instrument konfiguriert wird. Neben den in der App enthaltenen Plugins kannst du eines aus einer Datei laden und auf deinem Gerät behalten."
+        },
+        {
+          "type": "subtitle",
+          "text": "Ein Plugin Laden"
+        },
+        {
+          "type": "item",
+          "text": "Verbinde das Instrument, halte das Werkzeug-Symbol in der unteren Leiste gedrückt und bestätige den Dialog des Entwicklermodus."
+        },
+        {
+          "type": "item",
+          "text": "Wähle die JSON-Datei des Plugins. Hemiola prüft sie: Eine Datei, die kein gültiges Plugin ist, wird mit einer Meldung abgelehnt."
+        },
+        {
+          "type": "item",
+          "text": "Das Plugin öffnet sich in einer Sandbox: Das erzeugte MIDI wird in einer Warteschlange am unteren Bildschirmrand gesammelt. Senden überträgt die Warteschlange; Automatisch an Gerät senden schickt jede Nachricht sofort los."
+        },
+        {
+          "type": "subtitle",
+          "text": "Ein Plugin Speichern"
+        },
+        {
+          "type": "item",
+          "text": "Lokal Speichern behält das Plugin auf dem Gerät. Von da an wird es bei jedem Start geladen und für die Instrumente verwendet, die es erkennt."
+        },
+        {
+          "type": "item",
+          "text": "Ein gespeichertes Plugin hat Vorrang vor dem in der App enthaltenen Plugin für dasselbe Instrument. Hinter dem Gerätenamen steht dann (Lokal)."
+        },
+        {
+          "type": "item",
+          "text": "Einstellungen → Lokale Plugins listet die gespeicherten Plugins auf. Entfernen löscht eines; enthält die App ein Plugin für dasselbe Instrument, wird wieder dieses verwendet."
+        },
+        {
+          "type": "item",
+          "text": "Gespeicherte Plugins sind Teil der Backup-Datei und werden beim Zurücksetzen auf Werkseinstellungen gelöscht."
+        },
+        {
+          "type": "note",
+          "text": "Ein Plugin sendet MIDI an dein Instrument. Lade nur Plugins aus Quellen, denen du vertraust, und sieh dir die Warteschlange an, bevor du sendest."
         }
       ]
     },
@@ -1530,47 +2070,88 @@
       "entries": [
         {
           "type": "para",
-          "text": "Der Tab Datenschutz im Cloud-Konto steuert, wie Hemiola mit anonymen Gerätenutzungsdaten umgeht. Persönliche Daten werden niemals erfasst oder übertragen."
+          "text": "Der Tab Datenschutz im Cloud-Konto steuert, wie Hemiola mit anonymen Gerätenutzungsdaten umgeht. Persönliche Daten werden niemals erfasst oder übertragen.",
+          "grant": "cloud"
         },
         {
           "type": "subtitle",
-          "text": "Anonyme Gerätedaten"
+          "text": "Anonyme Gerätedaten",
+          "grant": "cloud"
         },
         {
           "type": "para",
-          "text": "Wenn aktiviert, meldet Hemiola anonyme Statistiken über angeschlossene MIDI-Geräte. Diese Daten dienen der Priorisierung der Plugin-Entwicklung."
+          "text": "Wenn aktiviert, meldet Hemiola anonyme Statistiken über angeschlossene MIDI-Geräte. Diese Daten dienen der Priorisierung der Plugin-Entwicklung.",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Daten werden immer gehasht und anonymisiert"
+          "text": "Daten werden immer gehasht und anonymisiert",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Persönliche Informationen werden nie übermittelt"
+          "text": "Persönliche Informationen werden nie übermittelt",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Sie können diese Option jederzeit im Datenschutz-Tab ändern"
+          "text": "Sie können diese Option jederzeit im Datenschutz-Tab ändern",
+          "grant": "cloud"
         },
         {
           "type": "subtitle",
-          "text": "Bekannte Geräte"
+          "text": "Bekannte Geräte",
+          "grant": "cloud"
         },
         {
           "type": "para",
-          "text": "Die Liste bekannter Geräte zeigt Geräte, deren anonyme Daten an den Server gemeldet wurden."
+          "text": "Die Liste bekannter Geräte zeigt Geräte, deren anonyme Daten an den Server gemeldet wurden.",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Tippen Sie auf Alle löschen, um alle Gerätedaten dauerhaft zu entfernen"
+          "text": "Tippen Sie auf Alle löschen, um alle Gerätedaten dauerhaft zu entfernen",
+          "grant": "cloud"
         },
         {
           "type": "item",
-          "text": "Nach dem Löschen ist die Liste leer, bis neue Daten gemeldet werden (wenn die Freigabe aktiviert ist)"
+          "text": "Nach dem Löschen ist die Liste leer, bis neue Daten gemeldet werden (wenn die Freigabe aktiviert ist)",
+          "grant": "cloud"
         },
         {
           "type": "note",
-          "text": "Beim ersten Anmelden wird ein Zustimmungsdialog angezeigt. Ihre Auswahl wird gespeichert, kann aber jederzeit im Datenschutz-Tab geändert werden."
+          "text": "Beim ersten Anmelden wird ein Zustimmungsdialog angezeigt. Ihre Auswahl wird gespeichert, kann aber jederzeit im Datenschutz-Tab geändert werden.",
+          "grant": "cloud"
+        },
+        {
+          "type": "para",
+          "text": "Hemiola erhebt keine personenbezogenen Daten. Deine Einstellungen, Presets und Aufnahmen bleiben auf deinem Gerät.",
+          "grant": "standalone"
+        },
+        {
+          "type": "subtitle",
+          "text": "Was Dein Gerät Verlässt",
+          "grant": "standalone"
+        },
+        {
+          "type": "item",
+          "text": "Inhaltsaktualisierungen: Die App fragt unseren Server nach aktualisierten Dateien (Soundfonts, Geräte-Plugins, Hilfe, Presets, Tipps). Die Anfragen enthalten keine Daten über dich; wie bei jeder Verbindung sieht der Server deine Netzwerkadresse.",
+          "grant": "standalone"
+        },
+        {
+          "type": "item",
+          "text": "Audio-Kalibrierung: Nach jeder Kalibrierung sendet die App ein anonymes Ergebnis: eine zufällige Kennung der Installation, Plattform, Gerätemodell, Region, gemessene Latenz und Kennzahlen zur Audioleistung. Das hilft, die App auf den tatsächlich genutzten Geräten zu verbessern.",
+          "grant": "standalone"
+        },
+        {
+          "type": "item",
+          "text": "Käufe: Kauf und Wiederherstellung der Vollversion werden vom App Store oder von Google Play abgewickelt.",
+          "grant": "standalone"
+        },
+        {
+          "type": "note",
+          "text": "Das sind die einzigen Verbindungen, die die App zu unserem Server aufbaut. Kein Preset, keine Aufnahme und kein Audio verlässt dein Gerät, es sei denn, du exportierst es selbst.",
+          "grant": "standalone"
         }
       ]
     },
@@ -1696,10 +2277,6 @@
         {
           "type": "para",
           "text": "LIVE-Taste auf der Startseite antippen, um den Live-Modus-Dialog zu öffnen. Wenn alle Prüfungen bestanden sind, Aktivieren antippen."
-        },
-        {
-          "type": "item",
-          "text": "Auf Android: Aktivieren fordert exklusiven Audio-Fokus an und verhindert, dass andere Apps Audio abspielen."
         },
         {
           "type": "item",

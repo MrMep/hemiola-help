@@ -30,7 +30,7 @@ Each help file follows this structure:
 
 ```json
 {
-  "version": 1,
+  "version": 2,
   "language": "en",
   "sections": [
     {
@@ -57,6 +57,25 @@ Each help file follows this structure:
 | `subtitle` | Sub-heading within a section |
 | `note` | Highlighted note box |
 | `table` | Table (pipe-separated columns, newline-separated rows) |
+
+### Optional fields
+
+| Field | Where | Meaning |
+|-------|-------|---------|
+| `anchor` | Section, entry | Stable slug the app uses to open the help at that point |
+| `grant` | Section, entry | Shows the section or the entry only in some builds of the app (see below) |
+
+`grant` takes one of these values:
+
+| Value | Shown when |
+|-------|------------|
+| `harmonizer`, `notepad` | The app has that feature (sections only) |
+| `cloud` | The cloud features of the app are switched on |
+| `standalone` | The cloud features of the app are switched off |
+
+A section or an entry without `grant` is always shown. Where a sentence is true only in one of the two states, the file keeps both versions next to each other, one marked `cloud` and one marked `standalone`: when you translate or correct one, check the other too.
+
+`version` is the version of the help content: the app keeps the help it ships with when a downloaded file has a lower number.
 
 ## Validation
 

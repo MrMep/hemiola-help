@@ -10,7 +10,7 @@
     "version": {
       "type": "integer",
       "minimum": 1,
-      "description": "Schema version number."
+      "description": "Version of the help content. The app keeps its bundled help when a downloaded file has a lower version."
     },
     "language": {
       "type": "string",
@@ -57,6 +57,11 @@
           "type": "string",
           "minLength": 1,
           "description": "Optional stable slug for deep-linking directly to this section (auto-scroll)."
+        },
+        "grant": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional. Shows the section only when the app has the named feature: \"harmonizer\", \"notepad\", \"cloud\" (the cloud features are switched on) or \"standalone\" (they are switched off). Without it the section is always shown; a value the app does not know is treated as shown."
         }
       }
     },
@@ -79,6 +84,11 @@
           "type": "string",
           "minLength": 1,
           "description": "Optional stable slug for deep-linking directly to this entry (auto-scroll)."
+        },
+        "grant": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional. Shows the entry only in one state of the app: \"cloud\" (the cloud features are switched on) or \"standalone\" (they are switched off). A sentence about the cloud and the sentence that replaces it stand next to each other, one marked \"cloud\" and one \"standalone\"."
         }
       }
     }
