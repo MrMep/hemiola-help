@@ -367,7 +367,7 @@
         },
         {
           "type": "item",
-          "text": "Su Windows la versione completa non è ancora acquistabile."
+          "text": "Su Windows l'acquisto passa dal Microsoft Store, dentro l'app: è disponibile solo nella copia di Hemiola installata dal Microsoft Store."
         },
         {
           "type": "subtitle",
@@ -375,7 +375,7 @@
         },
         {
           "type": "item",
-          "text": "Ripristina Acquisti, nello stesso pannello, riporta un acquisto fatto con lo stesso utente App Store o Google Play: dopo aver reinstallato l'app, su un dispositivo nuovo o dopo un ripristino di fabbrica."
+          "text": "Ripristina Acquisti, nello stesso pannello, riporta un acquisto fatto con lo stesso utente App Store, Google Play o Microsoft Store: dopo aver reinstallato l'app, su un dispositivo nuovo o dopo un ripristino di fabbrica."
         },
         {
           "type": "item",
@@ -383,7 +383,15 @@
         },
         {
           "type": "note",
-          "text": "Un acquisto appartiene all'utente del negozio, non al dispositivo. Un acquisto fatto sull'App Store non vale su Google Play, e viceversa."
+          "text": "Un acquisto appartiene all'utente del negozio, non al dispositivo. Un acquisto fatto in un negozio (App Store, Google Play, Microsoft Store) non vale negli altri."
+        },
+        {
+          "type": "subtitle",
+          "text": "Valutare L'App"
+        },
+        {
+          "type": "item",
+          "text": "Valuta Questa App, nello stesso pannello, apre il negozio da cui hai installato l'app (App Store, Google Play o Microsoft Store), dove puoi lasciare una valutazione. La riga compare solo dove l'app viene da un negozio."
         }
       ]
     },
@@ -1306,7 +1314,7 @@
         },
         {
           "type": "para",
-          "text": "Un'emulazione digitale di un sintetizzatore analogico classico, liberamente ispirata al Minimoog Model D."
+          "text": "Un'emulazione digitale di un sintetizzatore analogico classico degli anni '70."
         },
         {
           "type": "item",
@@ -1377,7 +1385,7 @@
         },
         {
           "type": "para",
-          "text": "Un filtro Moog Ladder a 4 poli (24 dB/oct) applicato per voce. Ad alta enfasi il filtro auto-oscilla, producendo un tono intonato."
+          "text": "Un filtro ladder a transistor a 4 poli (24 dB/oct) applicato per voce. Ad alta enfasi il filtro auto-oscilla, producendo un tono intonato."
         },
         {
           "type": "item",
@@ -2169,7 +2177,7 @@
         },
         {
           "type": "item",
-          "text": "Acquisti: l'acquisto e il ripristino della versione completa sono gestiti dall'App Store o da Google Play.",
+          "text": "Acquisti: l'acquisto e il ripristino della versione completa sono gestiti dall'App Store, da Google Play o dal Microsoft Store.",
           "grant": "standalone"
         },
         {

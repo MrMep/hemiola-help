@@ -367,7 +367,7 @@
         },
         {
           "type": "item",
-          "text": "On Windows the full version cannot be purchased yet."
+          "text": "On Windows the purchase goes through the Microsoft Store, inside the app: it is available only in the copy of Hemiola installed from the Microsoft Store."
         },
         {
           "type": "subtitle",
@@ -375,7 +375,7 @@
         },
         {
           "type": "item",
-          "text": "Restore Purchases, in the same panel, brings back a purchase made with the same App Store or Google Play user: after reinstalling the app, on a new device, or after a factory reset."
+          "text": "Restore Purchases, in the same panel, brings back a purchase made with the same App Store, Google Play or Microsoft Store user: after reinstalling the app, on a new device, or after a factory reset."
         },
         {
           "type": "item",
@@ -383,7 +383,15 @@
         },
         {
           "type": "note",
-          "text": "A purchase belongs to the store user, not to the device. A purchase made on the App Store is not available on Google Play, and the other way round."
+          "text": "A purchase belongs to the store user, not to the device. A purchase made in one store (App Store, Google Play, Microsoft Store) is not available in the others."
+        },
+        {
+          "type": "subtitle",
+          "text": "Rating The App"
+        },
+        {
+          "type": "item",
+          "text": "Rate This App, in the same panel, opens the store the app was installed from (App Store, Google Play or Microsoft Store), where you can leave a rating. The row is shown only where the app comes from a store."
         }
       ]
     },
@@ -1157,7 +1165,7 @@
         },
         {
           "type": "para",
-          "text": "Displays a real-time list of recently received and sent MIDI messages. Fully supports SysEx payloads (up to 200 recent messages). Features hexagonal views, text decoding, clock omission, and quick log exports."
+          "text": "Displays a real-time list of recently received and sent MIDI messages. Fully supports SysEx payloads (up to 200 recent messages). Features hexadecimal views, text decoding, clock omission, and quick log exports."
         },
         {
           "type": "item",
@@ -1306,7 +1314,7 @@
         },
         {
           "type": "para",
-          "text": "A digital emulation of a classic analog synthesizer, loosely inspired by the Minimoog Model D."
+          "text": "A digital emulation of a classic 1970s analog synthesizer."
         },
         {
           "type": "item",
@@ -1377,7 +1385,7 @@
         },
         {
           "type": "para",
-          "text": "A 4-pole (24 dB/oct) Moog Ladder filter applied per voice. At high emphasis the filter self-oscillates, producing a pitched tone."
+          "text": "A 4-pole (24 dB/oct) transistor ladder filter applied per voice. At high emphasis the filter self-oscillates, producing a pitched tone."
         },
         {
           "type": "item",
@@ -2169,7 +2177,7 @@
         },
         {
           "type": "item",
-          "text": "Purchases: buying or restoring the full version is handled by the App Store or Google Play.",
+          "text": "Purchases: buying or restoring the full version is handled by the App Store, Google Play or the Microsoft Store.",
           "grant": "standalone"
         },
         {

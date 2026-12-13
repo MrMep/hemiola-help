@@ -367,7 +367,7 @@
         },
         {
           "type": "item",
-          "text": "Unter Windows kann die Vollversion noch nicht gekauft werden."
+          "text": "Unter Windows läuft der Kauf über den Microsoft Store, direkt in der App: Er ist nur in der Kopie von Hemiola verfügbar, die aus dem Microsoft Store installiert wurde."
         },
         {
           "type": "subtitle",
@@ -375,7 +375,7 @@
         },
         {
           "type": "item",
-          "text": "Käufe wiederherstellen, im selben Fenster, holt einen Kauf zurück, der mit demselben App-Store- oder Google-Play-Benutzer getätigt wurde: nach einer Neuinstallation, auf einem neuen Gerät oder nach dem Zurücksetzen auf Werkseinstellungen."
+          "text": "Käufe wiederherstellen, im selben Fenster, holt einen Kauf zurück, der mit demselben App-Store-, Google-Play- oder Microsoft-Store-Benutzer getätigt wurde: nach einer Neuinstallation, auf einem neuen Gerät oder nach dem Zurücksetzen auf Werkseinstellungen."
         },
         {
           "type": "item",
@@ -383,7 +383,15 @@
         },
         {
           "type": "note",
-          "text": "Ein Kauf gehört zum Store-Benutzer, nicht zum Gerät. Ein Kauf im App Store ist bei Google Play nicht verfügbar und umgekehrt."
+          "text": "Ein Kauf gehört zum Store-Benutzer, nicht zum Gerät. Ein Kauf in einem Store (App Store, Google Play, Microsoft Store) ist in den anderen nicht verfügbar."
+        },
+        {
+          "type": "subtitle",
+          "text": "Die App Bewerten"
+        },
+        {
+          "type": "item",
+          "text": "Diese App bewerten, im selben Fenster, öffnet den Store, aus dem die App installiert wurde (App Store, Google Play oder Microsoft Store): Dort kannst du eine Bewertung abgeben. Die Zeile erscheint nur, wenn die App aus einem Store stammt."
         }
       ]
     },
@@ -593,7 +601,7 @@
         },
         {
           "type": "item",
-          "text": "Play / Stop: Drücken, um die Wiedergabe ab Schritt 1 zu starten oder anzuhalten."
+          "text": "Play / Stop: Wiedergabe-Taste drücken, um die Wiedergabe ab Schritt 1 zu starten. Erneut drücken, um zu stoppen. Die aktive Abspielposition (Spalte) ist hervorgehoben."
         },
         {
           "type": "item",
@@ -601,7 +609,7 @@
         },
         {
           "type": "item",
-          "text": "Tap Tempo: Mehrfach tippen, um das BPM automatisch einzustellen."
+          "text": "Tap Tempo: im gewünschten Tempo mehrfach tippen, um das BPM automatisch einzustellen. Hemiola mittelt die letzten Intervalle, um das BPM zu berechnen. Taps, die älter als 4 Sekunden sind, werden verworfen."
         },
         {
           "type": "subtitle",
@@ -633,7 +641,7 @@
         },
         {
           "type": "item",
-          "text": "Langer Druck auf die Melodie-Beschriftung löscht die Melodiespur sofort, oder Raster Löschen mit der Melodie / Bass-Checkbox verwenden."
+          "text": "Langer Druck auf die Melodie-Beschriftung löscht die Melodiespur sofort, oder Pattern Löschen mit der Melodie / Bass-Checkbox verwenden."
         },
         {
           "type": "subtitle",
@@ -641,7 +649,15 @@
         },
         {
           "type": "item",
-          "text": "BPM (40–240), Schritte (16/32), Swing (0–100, Schritt 5): Sofort wirksame Parameteränderungen."
+          "text": "BPM (40–240): Tempo mit dem +/−-Spinner einstellen. Änderungen wirken sofort."
+        },
+        {
+          "type": "item",
+          "text": "Schritte (16 / 32): zwischen 16 und 32 Schritten umschalten. Beim Wechsel auf 32 werden vorhandene Schritte aufgefüllt; beim Zurückschalten auf 16 werden die letzten 16 abgeschnitten."
+        },
+        {
+          "type": "item",
+          "text": "Swing (0–100, Schritt 5): Swing-Anteil auf ungeraden Schritten. 0 = gerade; höhere Werte erzeugen ein Shuffle-Feeling."
         },
         {
           "type": "item",
@@ -653,7 +669,11 @@
         },
         {
           "type": "item",
-          "text": "Tippen Sie auf den Pattern-Chip, um die Preset-Liste zu öffnen. Raster Löschen: Mülleimer öffnet Dialog mit separaten Checkboxen für Schlagzeug-Spuren und Melodie / Bass."
+          "text": "Auf den Pattern-Chip tippen, um die Preset-Liste zu öffnen. Werks-Pattern decken verschiedene Stile ab; eigene können gespeichert werden."
+        },
+        {
+          "type": "item",
+          "text": "Pattern Löschen: Mülleimer-Symbol antippen, um einen Dialog mit separaten Checkboxen für Schlagzeug-Spuren und Melodie / Bass zu öffnen. Nur die ausgewählten Spuren werden gelöscht."
         },
         {
           "type": "subtitle",
@@ -808,7 +828,7 @@
         },
         {
           "type": "item",
-          "text": "Tonleiter und Grundton — legen die diatonische Tonart fest."
+          "text": "Tonleiter und Grundton — legen die diatonische Tonart fest. Im Intervall-Picker werden nur Tonleitertöne angezeigt, wenn der Chromatische Modus aus ist."
         },
         {
           "type": "item",
@@ -820,7 +840,15 @@
         },
         {
           "type": "para",
-          "text": "Jede Stimme kann auf eine feste Tonhöhe gesperrt werden. Aktiviere den Schalter Feste Note, tippe auf Lernen und spiele die gewünschte Note auf der MIDI-Quelle."
+          "text": "Jede Stimme kann unabhängig von der gespielten Note auf eine einzelne Tonhöhe festgelegt werden (Pedalton)."
+        },
+        {
+          "type": "item",
+          "text": "Aktiviere den Schalter Feste Note, tippe auf Lernen und spiele eine beliebige Note auf der MIDI-Quelle. Die Note wird sofort gespeichert und der Lernmodus beendet sich automatisch."
+        },
+        {
+          "type": "item",
+          "text": "Ist eine feste Note aktiv, werden die Tonleiter- und Intervallregler dieser Stimme ausgeblendet."
         },
         {
           "type": "subtitle",
@@ -836,7 +864,7 @@
         },
         {
           "type": "para",
-          "text": "Wenn aktiviert, werden harmonisierte Noten auch an alle angeschlossenen MIDI-Hardware-Geräte weitergeleitet."
+          "text": "Wenn aktiviert, werden harmonisierte Noten auch an alle angeschlossenen MIDI-Hardware-Geräte weitergeleitet. Der interne SoundFont erhält die harmonisierten Noten immer."
         },
         {
           "type": "subtitle",
@@ -857,6 +885,10 @@
         {
           "type": "subtitle",
           "text": "Echtzeit-Steuerung (CC)"
+        },
+        {
+          "type": "para",
+          "text": "Wenn ein Steuergerät konfiguriert ist, steuern diese MIDI-CC-Nachrichten den Harmonizer in Echtzeit:"
         },
         {
           "type": "table",
@@ -1083,6 +1115,26 @@
           "text": "Testmodus (Ohr-Symbol): Wenn aktiviert, werden eingehende MIDI-Nachrichten nicht ausgeführt, sondern die passenden Zuordnungen blinken dreimal und die Liste scrollt zu ihnen. Nützlich um die externe Controller-Konfiguration zu überprüfen."
         },
         {
+          "type": "subtitle",
+          "text": "Wildcards und Gerätefilter"
+        },
+        {
+          "type": "para",
+          "text": "Der MIDI Mapper arbeitet als leistungsstarker Router und Umschreiber. Mit den Werten „OMNI“ und „ANY“ lassen sich mehrere Nachrichten abgleichen, mit „WIE EINGANG“ werden sie unverändert durchgereicht:"
+        },
+        {
+          "type": "item",
+          "text": "Gerätefilter: ein Mapping auf das Empfangen von oder Senden an ein bestimmtes verbundenes Gerät beschränken oder auf „JEDES GERÄT“ / „ALLE GERÄTE“ belassen."
+        },
+        {
+          "type": "item",
+          "text": "Kanal/Befehl: den Eingang auf „OMNI“ oder „ALLE MSGS“ setzen, um jeden eingehenden Datenstrom abzufangen, und den Ausgang auf „WIE EINGANG“, um die ursprüngliche Eigenschaft beizubehalten."
+        },
+        {
+          "type": "item",
+          "text": "Data 1: „-1“ eingeben, um jeden Noten- oder CC-Wert abzugleichen und dynamisch durchzureichen."
+        },
+        {
           "type": "note",
           "text": "Halten Sie die Schaltfläche Hinzufügen gedrückt, um alle Zuordnungen auf die Standardwerte zurückzusetzen und alle benutzerdefinierten Einträge zu löschen."
         },
@@ -1113,7 +1165,7 @@
         },
         {
           "type": "para",
-          "text": "Zeigt eine Echtzeitliste der zuletzt empfangenen MIDI-Nachrichten an. Nützlich zum Testen und Diagnostizieren von MIDI-Verbindungen sowie zum Identifizieren der richtigen Kanal-/Befehlswerte beim Erstellen von MIDI-Mapper-Einträgen."
+          "text": "Zeigt in Echtzeit eine Liste der zuletzt empfangenen und gesendeten MIDI-Nachrichten an. Unterstützt SysEx-Payloads vollständig (bis zu 200 aktuelle Nachrichten). Bietet Hex-Ansicht, Textdekodierung, Ausblenden des Clocks und schnellen Log-Export."
         },
         {
           "type": "item",
@@ -1121,27 +1173,7 @@
         },
         {
           "type": "item",
-          "text": "Tippen Sie auf die Löschen-Schaltfläche unten, um die aktuelle Nachrichtenliste zu löschen"
-        },
-        {
-          "type": "subtitle",
-          "text": "Wildcards & Device Filters"
-        },
-        {
-          "type": "para",
-          "text": "The MIDI Mapper acts as a powerful router and rewriter. You can use 'OMNI' and 'ANY' values to match multiple messages, and 'SAME AS IN' to pass them through unchanged:"
-        },
-        {
-          "type": "item",
-          "text": "Device Filters: restrict a mapping to listen from or send to a specific connected device, or leave as 'ANY DEVICE' / 'ALL DEVICES'."
-        },
-        {
-          "type": "item",
-          "text": "Channel/Command: set the input to 'OMNI' or 'ALL MSGS' to intercept any incoming stream, and set the output to 'SAME AS IN' to preserve the original property."
-        },
-        {
-          "type": "item",
-          "text": "Data 1: enter '-1' to match any note or CC value, passing it through dynamically."
+          "text": "Mit den Schaltern oben lässt sich das Scrollen pausieren, die Liste leeren, auf Hex-Ansicht umschalten, Payload-Daten dekodieren, Clock-Signale ausfiltern oder das Log zur Fehlersuche exportieren."
         },
         {
           "type": "subtitle",
@@ -1282,7 +1314,7 @@
         },
         {
           "type": "para",
-          "text": "Eine digitale Emulation eines klassischen analogen Synthesizers, locker inspiriert vom Minimoog Model D."
+          "text": "Eine digitale Emulation eines klassischen analogen Synthesizers der 1970er-Jahre."
         },
         {
           "type": "item",
@@ -1353,7 +1385,7 @@
         },
         {
           "type": "para",
-          "text": "Ein 4-Pol (24 dB/Okt) Moog-Ladder-Filter pro Stimme. Bei hoher Betonung geht der Filter in Selbstoszillation über."
+          "text": "Ein 4-Pol-Transistor-Ladder-Filter (24 dB/Okt) pro Stimme. Bei hoher Betonung geht der Filter in Selbstoszillation über."
         },
         {
           "type": "item",
@@ -2145,7 +2177,7 @@
         },
         {
           "type": "item",
-          "text": "Käufe: Kauf und Wiederherstellung der Vollversion werden vom App Store oder von Google Play abgewickelt.",
+          "text": "Käufe: Kauf und Wiederherstellung der Vollversion werden vom App Store, von Google Play oder vom Microsoft Store abgewickelt.",
           "grant": "standalone"
         },
         {
@@ -2175,15 +2207,15 @@
         },
         {
           "type": "item",
-          "text": "Stabilität: wie gleichmäßig die Latenz über mehrere Messungen hinweg ist. Ein stabiles Setup hält die gleiche Latenz."
+          "text": "Stabilität: wie gleichmäßig die Latenz über mehrere Messungen hinweg ist. Ein stabiles Setup hält die gleiche Latenz ohne Ausreißer."
         },
         {
           "type": "item",
-          "text": "Polyphonie: wie viele gleichzeitige Stimmen das Gerät ohne Audio-Artefakte verarbeiten kann."
+          "text": "Polyphonie: wie viele gleichzeitige Stimmen das Gerät ohne Audio-Aussetzer (XRuns) verarbeiten kann. Einfachere Geräte sind möglicherweise auf 3–5 Stimmen begrenzt."
         },
         {
           "type": "item",
-          "text": "Native Sample Rate: die Hardware-Abtastrate (typisch 44,1 kHz oder 48 kHz). Hemiola passt sich automatisch an, um Resampling zu vermeiden."
+          "text": "Native Sample Rate: die Hardware-Abtastrate (typisch 44,1 kHz oder 48 kHz). Hemiola passt sich automatisch an, um Resampling zu vermeiden, das die Latenz verschlechtern würde."
         },
         {
           "type": "subtitle",
@@ -2199,7 +2231,7 @@
         },
         {
           "type": "item",
-          "text": "Riskant (> 25 ms): hörbarer Delay. Kabelgebundene Kopfhörer verwenden und Hintergrund-Apps schließen."
+          "text": "Riskant (> 25 ms): hörbarer Delay. Kabelgebundene Kopfhörer verwenden, Hintergrund-Apps schließen oder die Audio-Puffergröße unter Einstellungen → Audio verringern."
         },
         {
           "type": "subtitle",
@@ -2238,8 +2270,16 @@
           "text": "Niedrige Frame-Rate: Bei mittlerer oder langsamer Stufe reduziert Hemiola automatisch die visuelle Komplexität. Ein Neustart verbessert das Ergebnis oft. Auf alten und/oder langsamen Geräten funktioniert Hemiola möglicherweise nicht korrekt: Probiere ein neueres und/oder leistungsstärkeres Gerät."
         },
         {
+          "type": "subtitle",
+          "text": "Kalibrierungsbericht"
+        },
+        {
+          "type": "para",
+          "text": "Nach Abschluss des Wizards wird ein Bericht mit Gerätemodell, Plattform, allen Bewertungen und dem Status „Bühnenbereit“ oder „Mögliche Audioprobleme“ angezeigt. Du kannst diese Karte jederzeit erneut öffnen, indem du auf dem Home-Bildschirm auf das Latenz-Tachometer tippst."
+        },
+        {
           "type": "note",
-          "text": "Bei kritischen Ergebnissen wird ein Link zur Online-Hilfe angezeigt. Häufige Ursachen: Hintergrund-Apps, nicht-native Samplerate oder Hardware-Einschränkungen."
+          "text": "Bei schlechten Ergebnissen: Bei kritischen Problemen wird ein Link zur Online-Hilfe angezeigt. Häufige Ursachen sind Hintergrund-Apps, die um Audio-Ressourcen konkurrieren, eine nicht-native Samplerate oder ein Gerät mit Hardware-Einschränkungen."
         },
         {
           "type": "subtitle",
@@ -2248,15 +2288,15 @@
         },
         {
           "type": "item",
-          "text": "Kabelgebundene Kopfhörer oder ein USB-Audio-Interface verwenden."
+          "text": "Kabelgebundene Kopfhörer oder ein USB-Audio-Interface verwenden — sie umgehen den internen DAC und halbieren die Latenz in der Regel."
         },
         {
           "type": "item",
-          "text": "Alle anderen Apps vor der Kalibrierung schließen."
+          "text": "Alle anderen Apps vor der Kalibrierung schließen, besonders Streaming- und Kommunikations-Apps."
         },
         {
           "type": "item",
-          "text": "Kalibrierung nach dem Anschließen oder Trennen von Audio-Hardware erneut ausführen."
+          "text": "Kalibrierung nach dem Anschließen oder Trennen von Audio-Hardware erneut ausführen — die native Samplerate kann sich ändern."
         }
       ]
     },
@@ -2268,7 +2308,7 @@
       "entries": [
         {
           "type": "para",
-          "text": "Der Live-Modus bereitet dein Gerät für einen Live-Auftritt vor. Er überprüft alle Bedingungen, die eine Performance stören könnten, und aktiviert die Audio-Engine-Schutzmaßnahmen mit einem einzigen Tippen."
+          "text": "Der Live-Modus bereitet dein Gerät für einen Live-Auftritt vor. Er prüft alle Bedingungen, die einen Auftritt auf der Bühne stören könnten, und aktiviert die Schutzfunktionen der Audio-Engine mit einem Tipp."
         },
         {
           "type": "subtitle",
@@ -2276,19 +2316,59 @@
         },
         {
           "type": "para",
-          "text": "LIVE-Taste auf der Startseite antippen, um den Live-Modus-Dialog zu öffnen. Wenn alle Prüfungen bestanden sind, Aktivieren antippen."
+          "text": "LIVE-Taste auf der Startseite antippen, um den Live-Modus-Dialog zu öffnen. Die Checkliste zeigt den aktuellen Status deines Setups. Wenn alle Prüfungen bestanden sind (oder nur Warnungen vorliegen), Aktivieren antippen."
         },
         {
           "type": "item",
-          "text": "Nicht stören: orange, wenn DND deaktiviert ist. Vor dem Auftritt in der Benachrichtigungsleiste aktivieren."
+          "text": "Die Synth-Engine startet automatisch, falls sie noch nicht lief."
         },
         {
           "type": "item",
-          "text": "Laden: orange, wenn ein Ladegerät angeschlossen ist. Ladegeräte können Brummen ins Audiosignal einbringen."
+          "text": "Die LIVE-Taste wird in der Akzentfarbe mit hervorgehobenem Rand dargestellt, solange der Live-Modus aktiv ist."
+        },
+        {
+          "type": "subtitle",
+          "text": "Checklistenpunkte"
         },
         {
           "type": "item",
-          "text": "Wärmezustand: orange/rot bei überhitztem Gerät. Thermisches Throttling beeinträchtigt die Audio-Performance."
+          "text": "Audio-Engine: zeigt die bei der letzten Kalibrierung gemessene Latenzstufe. Ein Pro-Grade-Ergebnis ist ideal. Wurde noch keine Kalibrierung durchgeführt, wird „—“ angezeigt."
+        },
+        {
+          "type": "item",
+          "text": "MIDI-Gerät: zeigt, ob ein MIDI-Controller verbunden ist, und seinen Namen. Orange bedeutet kein Gerät — du kannst trotzdem mit der Bildschirmtastatur spielen."
+        },
+        {
+          "type": "item",
+          "text": "Nicht Stören: orange, wenn DND deaktiviert ist. Vor dem Auftritt in der Benachrichtigungsleiste des Geräts aktivieren."
+        },
+        {
+          "type": "item",
+          "text": "Akku: orange unter 30 %. Vor dem Auftritt laden, um Audio-Aussetzer durch Energiesparmaßnahmen zu vermeiden."
+        },
+        {
+          "type": "item",
+          "text": "Laden: orange, wenn ein Ladegerät angeschlossen ist. Ladegeräte können Brummen in den Audiopfad einbringen — bei Störgeräuschen vor dem Auftritt abziehen."
+        },
+        {
+          "type": "item",
+          "text": "Thermischer Zustand: orange (Warnung) oder rot (kritisch), wenn das Gerät heiß ist. Thermisches Throttling verschlechtert die Audio-Leistung."
+        },
+        {
+          "type": "subtitle",
+          "text": "Live-Modus Deaktivieren"
+        },
+        {
+          "type": "para",
+          "text": "ACTIVE-Taste antippen, um den Dialog erneut zu öffnen, dann Deaktivieren antippen."
+        },
+        {
+          "type": "subtitle",
+          "text": "Audio-Unterbrechungen"
+        },
+        {
+          "type": "para",
+          "text": "Auch bei aktivem Live-Modus können bestimmte Systemereignisse das Audio unterbrechen. Hemiola behandelt diese sauber: Alle aktiven Noten werden sofort stummgeschaltet (MIDI Panic Soft) und ein nicht blockierendes Banner erscheint."
         },
         {
           "type": "note",
